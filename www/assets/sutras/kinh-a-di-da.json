@@ -1,0 +1,149 @@
+{
+  "sutra": "Kinh A Di Đà",
+  "en": "Amitabha Sutra",
+  "en_full": "The Smaller Sukhāvatīvyūha (Buddhabhāṣita-Amitāyuḥ-Sūtra)",
+  "translator_vi": "Hòa thượng Thích Trí Tịnh",
+  "han_translator_vi": "Đời Dao Tần, Ngài Tam Tạng Pháp Sư Cưu Ma La Thập (Kumārajīva)",
+  "source_vi": "https://www.phapthien.vn/kinh-a-di-da-ht-thich-tri-tinh",
+  "source_vi_crosscheck": "https://ia903101.us.archive.org/4/items/kinh-a-di-da/Kinh%20A%20DI%20%C4%90%C3%80.pdf (bản in cùng bản dịch Trí Tịnh; đối chiếu toàn văn bằng pdftotext) và Trí Tịnh Toàn Tập quyển 20, https://nigioikhatsi.net/kinhsach-pdf/Tri-Tinh-Toan-Tap-20.pdf",
+  "translator_en": "F. Max Müller (Sacred Books of the East, Vol. 49, Oxford, 1894)",
+  "source_en": "https://www.siteofenlightenment.org/Tripitaka/Books/T12n0367/The Smaller Sukhavati-vyuha (Muller).html (etext của SBE 49; cùng văn bản tại https://archive.sacred-texts.com/bud/sbe49/sbe4927.htm)",
+  "license_note": "Bản Việt của HT Thích Trí Tịnh được các tổ chức Phật giáo ấn tống, phát hành miễn phí phi thương mại; app miễn phí, ghi công đầy đủ. Bản Anh của F. Max Müller (1894) thuộc public domain. Lưu ý: bản Anh dịch từ Phạn văn, bản Việt dịch từ Hán văn của Cưu Ma La Thập nên chi tiết và thứ tự một số câu khác nhau (ví dụ tên các đức Phật sáu phương, cách diễn đạt về 'một lòng không tạp loạn' so với 'keep it in mind for one... seven nights'); hai bản chỉ song song theo chương, không song song từng đoạn.",
+  "chapters": [
+    {
+      "n": 1,
+      "title_vi": "Kỳ Viên Đại Hội",
+      "title_en": "The Assembly at Jetavana",
+      "text_vi": [
+        "Tôi nghe như vầy:",
+        "Một thuở nọ, đức Phật ở nơi vườn Kỳ Thọ Cấp Cô Độc nước Xá Vệ, cùng với một nghìn hai trăm năm mươi vị đại Tỳ kheo câu hội đều là bực đại A la hán mọi người đều quen biết, như là: Trưởng lão Xá Lợi Phất, Đại Mục Kiền Liên, Đại Ca Diếp, Ma ha Ca Chiên Diên, Ma ha Câu Hy La, Ly Bà Đa, Châu Lợi Bàn Đà Già, Nan Đà, A Nan Đà, La Hầu La, Kiều Phạm Ba Đề, Tân Đầu Lư Phả La Đọa, Ca Lưu Đà Di, Ma ha Kiếp Tân Na, Bạc Câu La, A Nâu Lâu Đà… Những vị đại đệ tử như thế và hàng đại Bồ tát: Văn Thù Sư Lợi Pháp Vương Tử, A Dật Đa Bồ tát, Càn Đà Ha Đề Bồ tát, Thường Tinh Tấn Bồ tát... cùng với các vị đại Bồ tát như thế và với vô lượng chư Thiên như ông Thích Đề Hoàn Nhơn v.v... Đại chúng cùng đến dự hội."
+      ],
+      "text_en": [
+        "ADORATION TO THE OMNISCIENT!",
+        "Thus it was heard by me: At one time the Blessed (Bhagavat, i.e. Buddha) dwelt at Srâvastî, in the Geta-grove, in the garden of Anâthapindaka, together with a large company of Bhikshus (mendicant friars), viz. with twelve hundred and fifty Bhikshus, all of them acquainted with the five kinds of knowledge, elders, great disciples, and Arhats such as Sâriputra, the elder, Mahâmaudgalyâyana, Mahâkâsyapa, Mahâkapphina, Mahâkâtyâyana, Mahâkaushthila, Revata, Suddhipanthaka, Nanda, Ânanda, Râhula, Gavâmpati, Bharadvâga, Kâlodayin, Vakkula, and Aniruddha. He dwelt together with these and many other great disciples, and together with many noble-minded Bodhisattvas, such as Mañgusrî, the prince, the Bodhisattva Agita, the Bodhisattva Gandhahastin, the Bodhisattva Nityodyukta, the Bodhisattva Anikshiptadhura. He dwelt together with them and many other noble-minded Bodhisattvas, and with Sakra, the Indra or King of the Devas, and with Brahman Sahâmpati. With these and many other hundred thousand nayutas of sons of the gods, Bhagavat dwelt at Srâvastî."
+      ]
+    },
+    {
+      "n": 2,
+      "title_vi": "Y Báo Chánh Báo",
+      "title_en": "The Reward Land and the Reward Body",
+      "text_vi": [
+        "Bấy giờ đức Phật bảo ngài Trưởng lão Xá Lợi Phất rằng:",
+        "Từ đây qua phương Tây quá mười muôn ức cõi Phật, có thế giới tên là Cực Lạc, trong thế giới đó có đức Phật hiệu là A Di Đà hiện nay đang nói pháp."
+      ],
+      "text_en": [
+        "Then Bhagavat addressed the honoured Sâriputra and said, 'O Sâriputra, after you have passed from here over a hundred thousand kotîs of Buddha countries there is in the Western part a Buddha country, a world called Sukhâvatî (the happy country). And there a Tathâgata, called Amitâyus, an Arhat, fully enlightened, dwells now, and remains, and supports himself, and teaches the Law."
+      ]
+    },
+    {
+      "n": 3,
+      "title_vi": "Y Báo Trang Nghiêm",
+      "title_en": "The Adornments of the Reward Land",
+      "text_vi": [
+        "Xá Lợi Phất! Cõi đó vì sao tên là Cực Lạc? Vì chúng sanh trong cõi đó không có bị những sự khổ, chỉ hưởng những điều vui, nên nước đó tên là Cực Lạc.",
+        "Xá Lợi Phất! Lại trong cõi Cực Lạc có bảy từng bao lơn, bảy từng mành lưới, bảy từng hàng cây, đều bằng bốn chất báu bao bọc giáp vòng, vì thế nên nước đó tên là Cực Lạc.",
+        "Xá Lợi Phất! Lại trong cõi Cực Lạc có ao bằng bảy chất báu, trong ao đầy dẫy nước đủ tám công đức, đáy ao thuần dùng cát vàng trải làm đất. Vàng, bạc, lưu ly, pha lê hiệp thành những thềm đường ở bốn bên ao; trên thềm đường có lầu gác cũng đều nghiêm sức bằng vàng bạc, lưu ly, pha lê, xa cừ, xích châu, mã não. Trong ao có hoa sen lớn như bánh xe: hoa sắc xanh thì ánh sáng xanh, sắc vàng thì ánh sáng vàng, sắc đỏ thì ánh sáng đỏ, sắc trắng thì ánh sáng trắng, mầu nhiệm thơm tho trong sạch.",
+        "Xá Lợi Phất! Cõi nước Cực Lạc thành tựu công đức trang nghiêm dường ấy.",
+        "Xá Lợi Phất! Lại trong cõi nước của đức Phật đó, thường trổi nhạc trời, đất bằng vàng ròng, ngày đêm sáu thời rưới hoa trời Mạn đà la. Chúng sanh trong cõi đó thường vào lúc sáng sớm, đều lấy đãy hoa đựng những hoa tốt đem cúng dường mười muôn ức đức Phật ở phương khác, đến giờ ăn liền trở về bổn quốc ăn cơm xong đi kinh hành.",
+        "Xá Lợi Phất! Cõi nước Cực Lạc thành tựu công đức trang nghiêm dường ấy.",
+        "Lại nữa, Xá Lợi Phất! Cõi đó thường có những giống chim màu sắc xinh đẹp lạ thường, nào chim Bạch hạc, Khổng tước, Anh võ, Xá lợi, Ca lăng tần già, Cộng mạng… những giống chim đó ngày đêm sáu thời kêu tiếng hòa nhã. Tiếng chim đó diễn nói những pháp như: ngũ căn, ngũ lực, thất Bồ đề phần, bát Thánh đạo phần v.v... Chúng sanh trong cõi đó nghe tiếng chim xong thảy đều niệm Phật, niệm Pháp, niệm Tăng!",
+        "Xá Lợi Phất! Ông chớ cho rằng những giống chim đó thật là do tội báo sanh ra. Vì sao? Vì cõi của đức Phật đó không có ba đường dữ. Xá Lợi Phất! Cõi của đức Phật đó tên đường dữ còn không có huống gì lại có sự thật. Những giống chim đó là do đức Phật A Di Đà muốn làm cho tiếng pháp được tuyên lưu mà biến hóa làm ra đấy thôi.",
+        "Xá Lợi Phất! Trong cõi nước của đức Phật đó, gió nhẹ thổi động các hàng cây báu và động các mành lưới báu, làm vang ra tiếng vi diệu, thí như trăm nghìn thứ nhạc đồng một lúc hòa chung. Người nào nghe tiếng đó tự nhiên đều sanh lòng niệm Phật, niệm Pháp, niệm Tăng.",
+        "Xá Lợi Phất! Cõi nước của đức Phật đó thành tựu công đức trang nghiêm dường ấy."
+      ],
+      "text_en": [
+        "'Now what do you think, Sâriputra, for what reason is that world called Sukhâvatî (the happy)? In that world Sukhâvatî O Sâriputra, there is neither bodily nor mental pain for living beings. The sources of happiness are innumerable there. For that reason is that world called Sukhâvatî (the happy).",
+        "'And again, O Sâriputra, that world Sukhâvatî is adorned with seven terraces, with seven rows of palm-trees, and with strings of bells. It is enclosed on every side, beautiful, brilliant with the four gems, viz. gold, silver, beryl and crystal. With such arrays of excellences peculiar to a Buddha country is that Buddha country adorned.",
+        "'And again, O Sâriputra, in that world Sukhâvatî there are lotus lakes, adorned with the seven gems, viz. gold, silver, beryl, crystal, red pearls, diamonds, and corals as the seventh. They are full of water which possesses the eight good qualities, their waters rise as high as the fords and bathing-places, so that even crows may drink there; they are strewn with golden sand. And in these lotus-lakes there are all around on the four sides four stairs, beautiful and brilliant with the four gems, viz. gold, silver, beryl, crystal. And on every side of these lotus-lakes gem-trees are growing, beautiful and brilliant with the seven gems, viz. gold, silver, beryl, crystal, red pearls, diamonds, and corals as the seventh. And in those lotus-lakes lotus-flowers are growing, blue, blue-coloured, of blue splendour, blue to behold; yellow, yellow-coloured, of yellow splendour, yellow to behold; red, red-coloured, of red splendour, red to behold; white, white-coloured, of white splendour, white to behold; beautiful, beautifully-coloured, of beautiful splendour, beautiful to behold, and in circumference as large as the wheel of a chariot.",
+        "'And again, O Sâriputra, in that Buddha country there are heavenly musical instruments always played on, and the earth is lovely and of golden colour. And in that Buddha country a flower-rain of heavenly Mândârava blossoms pours down three times every day, and three times every night. And the beings who are born there worship before their morning meal a hundred thousand kotîs of Buddhas by going to other worlds; and having showered a hundred thousand kotîs of flowers upon each Tathâgata, they return to their own world in time for the afternoon rest. With such arrays of excellences peculiar to a Buddha country is that Buddha country adorned.",
+        "'And again. O Sâriputra, there are in that Buddha country swans, curlews, and peacocks. Three times every night, and three times every day, they come together and perform a concert each uttering his own note. And from them thus uttering proceeds a sound proclaiming the five virtues, the five powers, and the seven steps leading towards the highest knowledge. When the men there hear that sound, remembrance of Buddha, remembrance of the Law, remembrance of the Church, rises in their mind.",
+        "'Now, do you think, O Sâriputra, that there are beings who have entered into the nature of animals (birds, &c.)? This is not to be thought of. The very name of hells is unknown in that Buddha country, and likewise that of (descent into) animal bodies and of the realm of Yama (the four apâyas). No, these tribes of birds have been made on purpose by the Tathâgata Amitâyus, and they utter the sound of the Law. With such arrays of excellences, &c.",
+        "'And again, O Sâriputra, when those rows of palm-trees and strings of bells in that Buddha country are moved by the wind, a sweet and enrapturing sound proceeds from them. Yes, O Sâriputra, as from a heavenly musical instrument consisting of a hundred thousand kotîs of sounds, when played by Âryas, a sweet and enrapturing sound proceeds, a sweet and enrapturing sound proceeds from those rows of palm-trees and strings of bells moved by the wind. And when the men hear that sound, reflection on Buddha arises in them, reflection on the Law, reflection on the Church. With such arrays of excellences, &c."
+      ]
+    },
+    {
+      "n": 4,
+      "title_vi": "Chánh Báo Vô Lượng Thù Thắng",
+      "title_en": "The Boundless Excellence of the Reward Body",
+      "text_vi": [
+        "Xá Lợi Phất! Nơi ý ông nghĩ sao? Đức Phật đó vì sao hiệu là A Di Đà?",
+        "Xá Lợi Phất! Đức Phật đó, hào quang sáng chói vô lượng, soi suốt các cõi nước trong mười phương không bị chướng ngại vì thế nên hiệu là A Di Đà.",
+        "Xá Lợi Phất! Đức Phật đó và nhân dân của Ngài sống lâu vô lượng vô biên a tăng kỳ kiếp, nên hiệu là A Di Đà.",
+        "Xá Lợi Phất! Đức Phật A Di Đà thành Phật nhẫn lại đến nay, đã được mười kiếp.",
+        "Xá Lợi Phất! Lại đức Phật đó có vô lượng vô biên Thanh văn đệ tử đều là bậc A la hán, chẳng phải tính đếm mà có thể biết được, hàng Bồ tát chúng cũng đông như thế.",
+        "Xá Lợi Phất! Cõi nước của đức Phật đó thành tựu công đức trang nghiêm dường ấy.",
+        "Xá Lợi Phất! Lại trong cõi Cực Lạc, những chúng sanh vãng sanh vào đó đều là bực Bất thối chuyển. Trong đó có rất nhiều vị bực Nhứt sanh bổ xứ, số đó rất đông, chẳng phải tính đếm mà biết được, chỉ có thể dùng số vô lượng vô biên a tăng kỳ để nói thôi!",
+        "Xá Lợi Phất! Chúng sanh nào nghe những điều trên đây, nên phải phát nguyện cầu sanh về nước đó. Vì sao? Vì đặng cùng với các bậc thượng thiện nhơn như thế câu hội một chỗ."
+      ],
+      "text_en": [
+        "'Now what do you think, O Sâriputra, for what reason is that Tathâgata called Amitâyus? The length of life (âyus), O Sâriputra, of that Tathâgata and of those men there is immeasurable (amita). Therefore is that Tathâgata called Amitâyus. And ten kalpas have passed, O Sâriputra, since that Tathâgata awoke to perfect knowledge.",
+        "'And what do you think, O Sâriputra, for what reason is that Tathâgata called Amitâbha? The splendour (âbhâ), O Sâriputra, of that Tathâgata is unimpeded over all Buddha countries. Therefore is that Tathâgata called Amitâbha.",
+        "'And there is, O Sâriputra, an innumerable assembly of disciples with that Tathâgata, purified and venerable persons, whose number it is not easy to count. With such arrays of excellences, &c."
+      ]
+    },
+    {
+      "n": 5,
+      "title_vi": "Nhơn Hạnh Vãng Sanh",
+      "title_en": "The Practice for Rebirth",
+      "text_vi": [
+        "Xá Lợi Phất! Chẳng có thể dùng chút ít thiện căn phước đức nhân duyên mà được sanh về cõi đó.",
+        "Xá Lợi Phất! Nếu có thiện nam tử, thiện nữ nhơn nào nghe nói đức Phật A Di Đà, rồi chấp trì danh hiệu của đức Phật đó, hoặc trong một ngày, hoặc hai ngày, hoặc ba ngày, hoặc bốn ngày, hoặc năm ngày, hoặc sáu ngày, hoặc bảy ngày, một lòng không tạp loạn. Thì người đó đến lúc lâm chung đức Phật A Di Đà cùng hàng Thánh chúng hiện thân ở trước người đó. Người đó lúc chết tâm thần không điên đảo, liền được vãng sanh về cõi nước Cực Lạc của đức Phật A Di Đà.",
+        "Xá Lợi Phất! Ta thấy có sự lợi ích ấy nên nói những lời như thế. Nếu có chúng sanh nào, nghe những lời trên đây, nên phải phát nguyện sanh về cõi nước Cực Lạc."
+      ],
+      "text_en": [
+        "'And again, O Sâriputra, of those beings also who are born in the Buddha country of the Tathâgata Amitâyus as purified Bodhisattvas, never to return again and bound by one birth only, of those Bodhisattvas also, O Sâriputra, the number is not easy to count, except they are reckoned as infinite in number.",
+        "'Then again all beings, O Sâriputra, ought to make fervent prayer for that Buddha country. And why? Because they come together there with such excellent men. Beings are not born in that Buddha country of the Tathâgata Amitâyus as a reward and result of good works performed in this present life.",
+        "No, whatever son or daughter of a family shall hear the name of the blessed Amitâyus, the Tathâgata, and having heard it, shall keep it in mind, and with thoughts undisturbed shall keep it in mind for one, two, three, four, five, six or seven nights,--when that son or daughter of a family comes to die, then that Amitâyus, the Tathâgata, surrounded by an assembly of disciples and followed by a host of Bodhisattvas, will stand before them at their hour of death, and they will depart this life with tranquil minds. After their death they will be born in the world Sukhâvatî in the Buddha country of the same Amitâyus, the Tathâgata. Therefore, then, O Sâriputra, having perceived this cause and effect, I with reverence say thus, Every son and every daughter of a family ought with their whole mind to make fervent prayer for that Buddha country."
+      ]
+    },
+    {
+      "n": 6,
+      "title_vi": "Sáu Phương Phật Đồng Khuyên Tin",
+      "title_en": "The Buddhas of the Six Directions Urge Faith",
+      "text_vi": [
+        "Xá Lợi Phất! Như Ta hôm nay ngợi khen công đức lợi ích chẳng thể nghĩ bàn của đức Phật A Di Đà. Phương Đông cũng có đức A Súc Bệ Phật, Tu Di Tướng Phật, Đại Tu Di Phật, Tu Di Quang Phật, Diệu Âm Phật... hằng hà sa số những đức Phật như thế đều ở tại nước mình, hiện ra tướng lưỡi rộng dài trùm khắp cõi Tam thiên Đại thiên mà nói lời thành thật rằng: Chúng sanh các ngươi phải nên tin Kinh Xưng Tán Bất Khả Tư Nghị Công Đức Nhứt Thiết Chư Phật Sở Hộ Niệm nầy.",
+        "Xá Lợi Phất! Thế giới phương Nam, có đức Nhựt Nguyệt Đăng Phật, Danh Văn Quang Phật, Đại Diệm Kiên Phật, Tu Di Đăng Phật, Vô Lượng Tinh Tấn Phật... hằng hà sa số những đức Phật như thế, đều ở tại nước mình, hiện ra tướng lưỡi rộng dài trùm khắp cõi Tam thiên Đại thiên mà nói lời thành thật rằng: Chúng sanh các ngươi phải nên tin Kinh Xưng Tán Bất Khả Tư Nghị Công Đức Nhứt Thiết Chư Phật Sở Hộ Niệm nầy.",
+        "Xá Lợi Phất! Thế giới phương Tây, có đức Vô Lượng Thọ Phật, Vô Lượng Tướng Phật, Vô Lượng Tràng Phật, Đại Quang Phật, Đại Minh Phật, Bửu Tướng Phật, Tịnh Quang Phật... hằng hà sa số những đức Phật như thế, đều ở tại nước mình, hiện ra tướng lưỡi rộng dài trùm khắp cõi Tam thiên Đại thiên mà nói lời thành thật rằng: Chúng sanh các ngươi phải nên tin Kinh Xưng Tán Bất Khả Tư Nghị Công Đức Nhứt Thiết Chư Phật Sở Hộ Niệm nầy.",
+        "Xá Lợi Phất! Thế giới phương Bắc, có đức Diệm Kiên Phật, Tối Thắng Âm Phật, Nan Trở Phật, Nhựt Sanh Phật, Võng Minh Phật... hằng hà sa số những đức Phật như thế, đều ở tại nước mình, hiện ra tướng lưỡi rộng dài trùm khắp cõi Tam thiên Đại thiên mà nói lời thành thật rằng: Chúng sanh các ngươi phải nên tin Kinh Xưng Tán Bất Khả Tư Nghị Công Đức Nhứt Thiết Chư Phật Sở Hộ Niệm nầy.",
+        "Xá Lợi Phất! Thế giới phương Dưới, có đức Sư Tử Phật, Danh Văn Phật, Danh Quang Phật, Đạt Ma Phật, Pháp Tràng Phật, Trì Pháp Phật... hằng hà sa số những đức Phật như thế, đều ở tại nước mình, hiện ra tướng lưỡi rộng dài trùm khắp cõi Tam thiên Đại thiên mà nói lời thành thật rằng: Chúng sanh các ngươi phải nên tin Kinh Xưng Tán Bất Khả Tư Nghị Công Đức Nhứt Thiết Chư Phật Sở Hộ Niệm nầy.",
+        "Xá Lợi Phất! Thế giới phương Trên, có đức Phạm Âm Phật, Tú Vương Phật, Hương Thượng Phật, Hương Quang Phật, Đại Diệm Kiên Phật, Tạp Sắc Bửu Hoa Nghiêm Thân Phật, Ta La Thọ Vương Phật, Bửu Hoa Đức Phật, Kiến Nhứt Thiết Nghĩa Phật, Như Tu Di Sơn Phật.. hằng hà sa số những đức Phật như thế, đều ở tại nước mình, hiện ra tướng lưỡi rộng dài trùm khắp cõi Tam thiên Đại thiên mà nói lời thành thật rằng: Chúng sanh các ngươi phải nên tin Kinh Xưng Tán Bất Khả Tư Nghị Công Đức Nhứt Thiết Chư Phật Sở Hộ Niệm nầy.",
+        "Xá Lợi Phất! Nơi ý của ông nghĩ thế nào, vì sao tên là Kinh Nhứt Thiết Chư Phật Sở Hộ Niệm?",
+        "Xá Lợi Phất! Vì nếu có thiện nam tử, thiện nữ nhơn nào nghe kinh nầy mà thọ trì đó và nghe danh hiệu của các đức Phật, thì những thiện nam tử cùng thiện nữ nhơn ấy đều được tất cả các đức Phật hộ niệm, đều được không thối chuyển nơi đạo Vô thượng Chánh đẳng Chánh giác.",
+        "Xá Lợi Phất! Cho nên các ông đều phải tin nhận lời của Ta và của các đức Phật nói.",
+        "Xá Lợi Phất! Nếu có người đã phát nguyện, hiện nay phát nguyện, sẽ phát nguyện muốn sanh về cõi nước của đức Phật A Di Đà, thì những người ấy đều được không thối chuyển nơi đạo Vô thượng Chánh đẳng Chánh giác; nơi cõi nước kia, hoặc đã sanh về rồi, hoặc hiện nay sanh về, hoặc sẽ sanh về.",
+        "Xá Lợi Phất! Cho nên các thiện nam tử, thiện nữ nhơn nếu người nào có lòng tin thì phải nên phát nguyện sanh về cõi nước kia."
+      ],
+      "text_en": [
+        "'And now, O Sâriputra, as I here at present glorify that world, thus, in the East, O Sâriputra, other blessed Buddhas, led by the Tathâgata Akshobhya, the Tathâgata Merudhvaga, the Tathâgata Mahâmeru, the Tathâgata Meruprabhâsa, and the Tathâgata Mañgudhvaga, equal in number to the sand of the river Gangi, comprehend their own Buddha countries in their speech, and then reveal them.",
+        "Accept this repetition of the Law, called the \"Favour of all Buddhas,\" which magnifies their inconceivable excellences.",
+        "'Thus also in the South do other blessed Buddhas, led by the Tathâgata Kandrasûryapradîpa. the Tathâgata Yasahprabha, the Tathâgata Mahârkiskandha, the Tathâgata Merupradîpa, the Tathâgata Anantavîrya, equal in number to the sand of the river Gangâ, comprehend their own Buddha countries in their speech, and then reveal them. Accept, &c.",
+        "'Thus also in the West do other blessed Buddhas, led by the Tathâgata Amitâyus, the Tathâgata Amitaskandha, the Tathâgata Amitadhvaga, the Tathâgata Mahâprabha, the Tathâgata Mahâratnaketu, the Tathâgata Suddharasmiprabha, equal in number to the sand of the river Gangâ, comprehend, &c.",
+        "'Thus also in the North do other blessed Buddhas, led by the Tathâgata Mahârkiskandha, the Tathâgata Vaisvânaranirghosha, the Tathâgata Dundubhisvaranirghosha, the Tathâgata Dushpradharsha, the Tathâgata Âdityasambhava, the Tathâgata Galeniprabha (Gvalanaprabha?), the Tathâgata Prabhâkara, equal in number to the sand, &c.",
+        "'Thus also in the Nadir do other blessed Buddhas, led by the Tathâgata Simha, the Tathâgata Yasas, the Tathâgata Yasahprabhâva, the Tathâgata Dharma, the Tathâgata Dharmadhara, the Tathâgata Dharmadhvaga, equal in number to the sand, &c.",
+        "'Thus also in the Zenith do other blessed Buddhas, led by the Tathâgata Brahmaghosha, the Tathâgata Nakshatrarâga, the Tathâgata Indraketudhvagarâga, the Tathâgata Gandhottama, the Tathâgata Gandhaprabhâsa, the Tathâgata Mahârkiskandha, the Tathâgata Ratnakusumasampushpitagâtra, the Tathâgata Sâlendrarâga, the Tathâgata Ratnotpalasrî, the Tathâgata Sarvârthadarsa, the Tathâgata Sumerukalpa, equal in number to the sand, &c.",
+        "'Now what do you think, O Sâriputra, for what reason is that repetition (treatise) of the Law called the Favour of all Buddhas? Every son or daughter of a family who shall hear the name of that repetition of the Law and retain in their memory the names of those blessed Buddhas, will be favoured by the Buddhas, and will never return again, being once in possession of the transcendent true knowledge. Therefore, then, O Sâriputra, believe, accept, and do not doubt of me and those blessed Buddhas!",
+        "'Whatever sons or daughters of a family shall make mental prayer for the Buddha country of that blessed Amitâyus, the Tathâgata, or are making it now or have made it formerly, all these will never return again, being once in possession of the transcendent true knowledge. They will be born in that Buddha country, have been born, or are being born now. Therefore, then, O Sâriputra, mental prayer is to be made for that Buddha country by faithful sons and daughters of a family."
+      ]
+    },
+    {
+      "n": 7,
+      "title_vi": "Thuyết Kinh Rất Khó",
+      "title_en": "The Teaching Hard to Preach",
+      "text_vi": [
+        "Xá Lợi Phất! Như Ta hôm nay ngợi khen công đức chẳng thể nghĩ bàn của các đức Phật, các đức Phật đó cũng ngợi khen công đức chẳng thể nghĩ bàn của Ta mà nói lời nầy:",
+        "Đức Thích Ca Mâu Ni Phật hay làm được việc rất khó khăn hy hữu, có thể ở trong cõi ta bà đời ác năm món trược: kiếp trược, kiến trược, phiền não trược, chúng sanh trược, mạng trược, mà Ngài chứng được ngôi Vô thượng Chánh đẳng Chánh giác, Ngài vì các chúng sanh nói kinh pháp mà tất cả thế gian khó tin nầy.",
+        "Xá Lợi Phất! Phải biết rằng Ta ở trong đời ác ngũ trược thực hành việc khó nầy: được thành bực Vô thượng Chánh giác và vì tất cả thế gian nói kinh pháp khó tin nầy, đó là rất khó!",
+        "Đức Phật nói kinh nầy rồi, ngài Xá Lợi Phất cùng các vị Tỳ kheo, tất cả trong đời: trời, người, A tu la v.v... nghe lời của đức Phật dạy, đều vui mừng tin nhận đảnh lễ Phật mà lui ra."
+      ],
+      "text_en": [
+        "'And as I at present magnify here the inconceivable excellences of those blessed Buddhas, thus, O Sâriputra, do those blessed Buddhas magnify my own inconceivable excellences.",
+        "'A very difficult work has been done by Sâkyamuni, the sovereign of the Sâkyas. Having obtained the transcendent true knowledge in this world Sahâ, he taught the Law which all the world is reluctant to accept, during this corruption of the present kalpa, during this corruption of mankind, during this corruption of belief, during this corruption of life, during this corruption of passions.",
+        "'This is even for me, O Sâriputra, an extremely difficult work that, having obtained the transcendent true knowledge in this world Sahâ, I taught the Law which all the world is reluctant to accept, during this corruption of mankind, of belief, of passion, of life, and of this present kalpa.'",
+        "Thus spoke Bhagavat joyful in his mind. And the honourable Sâriputra, and the Bhikshus and Bodhisattvas, and the whole world with the gods, men, evil spirits and genii, applauded the speech of Bhagavat.",
+        "This is the Mahâyânasûtra called Sukhâvatî-vyûha."
+      ]
+    }
+  ],
+  "note": "Kiểm chứng 2026-11-28. Chỉ lấy phần chính kinh (từ 'PHẬT THUYẾT KINH A DI ĐÀ' đến '...đảnh lễ Phật mà lui ra.'); ĐÃ LOẠI phần nghi lễ bao quanh trên trang nguồn: Cúng hương, Tán thán Phật, Quán tưởng, Bài kệ khai kinh ở trước, và A-Di-Đà Phật Tán, Hồi hướng, Tam quy y cùng phần giải thích ngũ trược ở sau. 7 chương theo đúng mục lục trên trang nguồn; tổng 40 đoạn Việt, 30 đoạn Anh. Các dấu chú thích dạng (1)...(15) trên trang nguồn đã bỏ (đó là số chú thích, không phải lời kinh). Chương 1: câu mở đầu 'Một thuở nọ... như là:' và danh sách đệ tử vốn tách làm 2 thẻ <p> trên web nhưng là một câu liền mạch nên đã nối lại. Bản Anh giữ nguyên chính tả phiên âm thế kỷ 19 của etext SBE (ví dụ 'Srâvastî', 'Geta-grove' tức Jeta, 'Kandrasûryapradîpa', 'Sâriputra'); chỉ sửa 3 chỗ đã đối chiếu với bản in 1894 (scan archive.org): 'Mahcâratnaketu' -> 'Mahâratnaketu', 'Tathcigata' -> 'Tathâgata', 'countrya flower-rain' -> 'country a flower-rain' (lỗi mất khoảng trắng khi ngắt dòng). Các dấu ngoặc '[n]' là số chú thích của Müller, đã bỏ cùng toàn bộ chú thích. Cách chia đoạn bản Anh theo đúng đoạn văn trong bản in 1894 (đối chiếu bằng scan archive.org): các thẻ <p> của etext bị ngắt trang đã nối lại khi câu chưa kết thúc, các đoạn mới giữ nguyên. Chương 1 bản Anh có thêm câu mở đầu 'Adoration to the Omniscient!' (lời quy kính 'namo sarvajñāya') không có tương ứng trong bản Việt.",
+  "crosscheck_note": "Đối chiếu toàn văn Việt với bản PDF cùng bản dịch Trí Tịnh (archive.org): khớp, kể cả các điểm dễ lẫn — 'Tôi nghe như vầy' (không phải 'Ta nghe như vầy' như một bản đánh máy cũ trên Google Drive), 'thành Phật nhẫn lại đến nay, đã được mười kiếp', 'Bạc Câu La, A Nâu Lâu Đà'. Đối chiếu thêm đoạn mở đầu và đoạn kết với Trí Tịnh Toàn Tập quyển 20 — khớp."
+}

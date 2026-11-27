@@ -1,0 +1,52 @@
+{
+  "sutra": "Bát Nhã Ba La Mật Đa Tâm Kinh",
+  "en": "Heart Sutra",
+  "en_full": "Prajñāpāramitā Hṛdaya Sūtra",
+  "translator_vi": "Hòa thượng Thích Trí Thủ (dịch từ bản Hán của Ngài Huyền Trang)",
+  "translator_vi_note": "Bản PHIÊN ÂM là lời tụng Hán-Việt theo bản Hán dịch của Ngài Huyền Trang (Xuanzang); bản DỊCH NGHĨA là bản dịch Việt của HT Thích Trí Thủ, dựa theo bản Huyền Trang, có tham khảo Phạn văn và các bản dịch khác (theo Lời giới thiệu trên trang nguồn).",
+  "source_vi": "https://www.daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu",
+  "source_vi_crosscheck": "https://sieuly.com/tinhquang/batnhatamkinh/ (bản Bát Nhã Tâm Kinh khác — phiên âm và dịch nghĩa của Bình An Sơn sưu tập, nguồn www.budsas.org; chỉ dùng để đối chiếu nội dung, không phải bản Trí Thủ)",
+  "translator_en": "Tripitaka Master Hsuan-Hua (Buddhist Text Translation Society)",
+  "source_en": "https://ia800506.us.archive.org/11/items/Prajna-Paramita-Heart-Sutra/HeartSutra_djvu.txt (sách ấn tống song ngữ Việt–Anh 'Prajna-paramita Heart Sutra / Bat-nha ba-la-mat-da Tam-kinh')",
+  "license_note": "Bản Việt của HT Thích Trí Thủ và bản Anh của HT Tuyên Hóa (Hsuan-Hua) đều được các tổ chức Phật giáo ấn tống, phát hành miễn phí phi thương mại (sách ghi 'Free distribution only / Sách ấn tống, không được bán'); app miễn phí, ghi công đầy đủ. Bản Anh KHÔNG phải public domain theo nghĩa hẹp (BTTS giữ bản quyền nhưng phát hành miễn phí). Bản Anh public-domain thay thế: F. Max Müller, 'The Smaller Pragñâ-pâramitâ-hridaya-sûtra', Sacred Books of the East Vol. 49 (1894), https://sacred-texts.com/book/buddhist-mahayana-texts/the-smaller-pragna-paramita-hridaya-sutra — không dùng làm bản chính vì dịch từ Phạn văn, văn cổ và lược bớt nhiều đoạn bằng '&c.' (không đầy đủ cho tra cứu). Không tìm thấy Tâm Kinh trên SuttaCentral (API suttaplex 'hrdaya' trả về rỗng, kiểm tra 2026-11-28).",
+  "chapters": [
+    {
+      "n": 1,
+      "title_vi": "Phiên âm Hán-Việt",
+      "title_en": "Sino-Vietnamese Recitation",
+      "note": "Lời tụng Hán-Việt theo bản Hán của Ngài Huyền Trang; không có bản Anh tương ứng (bản Anh ở chương 2 chỉ tương ứng với phần Dịch nghĩa).",
+      "text_vi": [
+        "Quán tự tại bồ tát hành thâm Bát nhã ba la mật đa thời chiếu kiến ngũ uẩn giai không, độ nhất thiết khổ ách.",
+        "Xá Lợi Tử! Sắc bất dị không, không bất dị sắc; sắc tức thị không, không tức thị sắc; thọ, tưởng, hành, thức diệc phục như thị.",
+        "Xá Lợi Tử! Thị chư pháp không tướng, bất sanh bất diệt, bất cấu bất tịnh, bất tăng bất giảm. Thị cố không trung, vô sắc, vô thọ, tưởng, hành, thức; vô nhãn, nhĩ, tỷ, thiệt, thân, ý; vô sắc, thanh, hương, vị, xúc, pháp; vô nhãn giới, nãi chí vô ý thức giới; vô vô minh diệc vô vô minh tận; nãi chí vô lão tử, diệc vô lão tử tận; vô khổ, tập, diệt, đạo; vô trí diệc vô đắc.",
+        "Dĩ vô sở đắc cố, bồ đề tát đỏa y Bát nhã ba la mật đa cố tâm vô quái ngại; vô quái ngại cố vô hữu khủng bố; viễn ly điên đảo mộng tưởng; cứu cánh niết bàn, tam thế chư Phật y Bát nhã ba la mật đa cố đắc a nậu đa la tam miệu tam bồ đề.",
+        "Cố tri Bát nhã ba la mật đa, thị đại thần chú, thị đại minh chú, thị vô thượng chú, thị vô đẳng đẳng chú, năng trừ nhứt thiết khổ, chơn thiệt bất hư.",
+        "Cố thuyết Bát nhã ba la mật đa chú, tức thuyết chú viết: Yết đế, Yết đế, Ba la Yết đế, Ba la tăng Yết đế, Bồ đề. Tát bà ha."
+      ]
+    },
+    {
+      "n": 2,
+      "title_vi": "Dịch nghĩa",
+      "title_en": "Vietnamese Translation",
+      "note": "Bản dịch nghĩa của HT Thích Trí Thủ. Bản Anh (Hsuan-Hua) được chia lại đoạn ở ranh giới câu để song song 1:1 với 6 đoạn Việt (không thay đổi từ ngữ); trong sách gốc bản Anh có 6 đoạn với cách chia khác: đoạn 5 của sách gộp câu về chư Phật ba đời + đoạn về thần chú, và câu chú đứng riêng một đoạn.",
+      "text_vi": [
+        "Bồ tát Quán tự tại khi hành Bát nhã ba la mật đa sâu xa soi thấy năm uẩn đều không, vượt qua mọi khổ ách.",
+        "Xá Lợi Tử! Sắc chẳng khác không, không chẳng khác sắc; sắc tức là không, không tức là sắc; thọ, tưởng, hành, thức cũng lại như vậy.",
+        "Xá Lợi Tử! Tướng không các pháp đây, chẳng sanh chẳng diệt, chẳng dơ chẳng sạch, chẳng thêm chẳng bớt. Cho nên, trong không, không sắc, không thọ, tưởng, hành, thức; không mắt, tai, mũi, lưỡi, thân, ý; không sắc, thanh, hương, vị, xúc, pháp; không nhãn giới cho đến không ý thức giới; không vô minh cũng không vô minh hết; cho đến không già chết, cũng không già chết hết; không khổ, tập, diệt, đạo; không trí cũng không đắc.",
+        "Bởi không sở đắc, Bồ tát nương Bát nhã ba la mật đa, nên tâm không mắc ngại; vì không mắc ngại nên không sợ hãi, xa lìa mộng tưởng điên đảo, rốt ráo niết bàn. Chư Phật ba đời nương Bát nhã ba la mật đa nên chứng a nậu đa la tam miệu tam bồ đề.",
+        "Nên biết Bát nhã ba la mật đa là chú thần lớn, là chú minh lớn, là chú vô thượng, là chú không gì sánh bằng, trừ hết mọi khổ ách, chắc thật vì không dối.",
+        "Nên nói chú Bát nhã ba la mật đa, nên nói chú rằng: Yết đế, Yết đế, Ba la Yết đế, Ba la tăng Yết đế, Bồ đề, Tát bà ha."
+      ],
+      "text_en": [
+        "When Avalokiteshvara Bodhisattva was practicing the profound prajna paramita, he illuminated the five skandhas and saw that they are all empty, and he crossed beyond all suffering and difficulty.",
+        "Shariputra, form does not differ from emptiness; emptiness does not differ from form. Form itself is emptiness; emptiness itself is form. So, too, are feeling, cognition, formation, and consciousness.",
+        "Shariputra, all dharmas are empty of characteristics. They are not produced. Not destroyed, not defiled, not pure, and they neither increase nor diminish. Therefore, in emptiness there is no form, feeling, cognition, formation, or consciousness; no eyes, ears, nose, tongue, body, or mind; no sights, sounds, smells, tastes, objects of touch, or dharmas; no field of the eyes, up to and including no field of mind-consciousness; and no ignorance or ending of ignorance, up to and including no old age and death or ending of old age and death. There is no suffering, no accumulating, no extinction, no way, and no understanding and no attaining.",
+        "Because nothing is attained, the Bodhisattva, through reliance on prajna paramita, is unimpeded in his mind. Because there is no impediment, he is not afraid, and he leaves distorted dream-thinking far behind. Ultimately Nirvana! All Buddhas of the three periods of time attain Anuttarasamyaksambodhi through reliance on prajna paramita.",
+        "Therefore, know that prajna paramita is a great spiritual mantra, a great bright mantra, a supreme mantra, an unequalled mantra. It can remove all suffering; it is genuine and not false.",
+        "That is why the mantra of prajna paramita was spoken. Recite it like this: Gate gate paragate parasamgate bodhi svaha!"
+      ]
+    }
+  ],
+  "note": "Kiểm chứng 2026-11-28. Tâm Kinh là 1 đoạn duy nhất; file chia làm 2 chương theo đúng 2 tiêu đề trên trang nguồn (PHIÊN ÂM / DỊCH NGHĨA), mỗi chương 6 đoạn. Đối chiếu: phiên âm Trí Thủ so với bản sieuly/budsas cùng một văn bản Huyền Trang, chỉ khác chính tả từng chỗ (nhất/nhứt, tát đỏa/tát đõa, chơn thiệt/chân thật, 'vô nhãn, nhĩ, tỷ...' so với 'Vô nhãn nhĩ tỷ thiệt thân ý'), giữ nguyên theo bản Trí Thủ. Dịch nghĩa Trí Thủ không tìm thấy nguồn thứ hai cùng bản dịch để đối chiếu từng chữ (bản sieuly là bản dịch khác, chỉ xác nhận cùng nội dung). Lỗi chính tả do quét sách trong bản Anh đã sửa: 'bod hi svaha' -> 'bodhi svaha'. Không đưa Phạn văn Sanskrit vào file (bản Sanskrit trong sách ấn tống bị lỗi OCR, có chỗ khuyết '(...)'); bản Sanskrit chuẩn có tại GRETIL (gretil.sub.uni-goettingen.de, Prajnaparamitahrdayasutra) nếu sau này cần.",
+  "crosscheck_note": "Phiên âm: đối chiếu 3 đoạn đầu + đoạn chú với sieuly.com (bản Huyền Trang) — khớp nội dung, khác chính tả như ghi trên. Dịch nghĩa: đối chiếu ý với bản dịch Bình An Sơn (sieuly) — cùng nội dung, khác lời văn (bản dịch khác)."
+}

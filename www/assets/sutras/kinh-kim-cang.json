@@ -1,0 +1,492 @@
+{
+  "sutra": "Kinh Kim Cang",
+  "en": "Diamond Sutra",
+  "translator_vi": "Tỳ kheo Thích Duy Lực (dịch từ Hán bản của Tam Tạng Pháp Sư Cưu Ma La Thập; Kinh Kim Cang Bát Nhã Ba La Mật)",
+  "source_vi": "http://tosuthien.info/kinh_sach_storage/kinh%20kim%20cang.pdf",
+  "source_vi_crosscheck": "https://maynghekinhphat.com/kinh-kim-cang-y-nghia-va-tu-tuong-cot-loi/ (article confirming Kumarajiva Chinese source, Taisho T08n0235, 32 pham; full text not on that page)",
+  "translator_en": "F. Max Müller (from the Sanskrit; Sacred Books of the East, vol. 49, Part II, Oxford: Clarendon Press, 1894)",
+  "source_en": "https://tianmu.org/good-work-library/buddhist/mahayana-sutras/perfection-of-wisdom/diamond-sutra (reproduces Max Muller 1894)",
+  "license_note": "Vietnamese: HT Thich Duy Luc translation, freely distributed by Buddhist organisations for non-commercial use; free app with full attribution. English: F. Max Muller 1894 translation is public domain (published 1894). A. Charles Muller's newer English translation (2013, same Kumarajiva source) was NOT used: he asks readers to refrain from republishing it on their own web site; only his 32 descriptive chapter headings are used as title_en (titles only). English chapter titles follow Muller's headings.",
+  "preface_vi": [
+    "Kinh Kim Cang là một phẩm trong Kinh Đại Bát Nhã 600 quyển. Kinh này từ đầu đến cuối đều hiển bày nghĩa ba câu, nếu đọc giả thấu suốt được nghĩa ba câu của Kinh này, thì đối với tất cả kinh đại thừa liễu nghĩa đều thấu suốt cả. Nghĩa ba câu cũng như nghĩa tứ cú kệ, phá hết tất cả tứ tướng chấp thật, chẳng hai chẳng khác. Nói chấp thật tức là lọt vào tương đối, thuộc về biên kiến, bất cứ chấp có là thật, chấp không là thật, chấp chơn là thật, chấp giả là thật, đều là chấp thật cả. Tiếng Hán có văn ngôn và bạch thoại. Văn ngôn đời xưa quá súc tích, thường hay có ý mà chẳng có lời, người xưa nói \"đọc chỗ chẳng có chữ\" là vậy. Chúng tôi gặp những trường hợp này thì thêm lời vào để sáng tỏ ý nghĩa ẩn trong văn, những danh từ tiếng Hán mà tiếng Việt ít dùng, lại chẳng thể dịch ra tiếng Việt thì chúng tôi ghi chú, còn những nghĩa lý thâm sâu khó hiểu thì chúng tôi lược giải thêm. Vì đọc giả cảm thấy phần 27 còn hơi tối nghĩa, nên kỳ in này chúng tôi lược giải thêm để sáng tỏ nghĩa kinh trong phần này.",
+    "Nói tóm lại, chúng tôi dịch Kinh này là mong giúp cho đọc giả dễ hiểu nghĩa kinh, theo đó tu hành để đưa đến kiến tánh (giải thoát).",
+    "Thích Duy Lực."
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title_vi": "Pháp Hội Nhân Do",
+      "title_en": "Convocation of the Assembly",
+      "text_vi": [
+        "Tôi nghe như vầy, một thuở Phật ở nước Xá Vệ, nơi tịnh xá Kỳ Thọ Cấp Cô Độc, cùng chúng Đại Tỳ Kheo một ngàn hai trăm năm mươi vị. Bấy giờ đến giờ ăn, Thế Tôn đắp mang y bát, vào đại thành Xá Vệ, theo thứ tự khất thực từng nhà trong thành xong, trở về chổ ở thọ trai, rồi cất y bát, đại chúng rửa chân, trải tọa cụ cùng ngồi."
+      ],
+      "text_en": [
+        "Adoration to the blessed Ārya-Prajñāpāramitā (Perfection of Wisdom).",
+        "Thus it was heard by me: At one time Bhagavat dwelt in Srāvastī, in the grove of Geta, in the garden of Anāthapindada, together with a large company of Bhikshus, viz. with 1250 Bhikshus, with many noble-minded Bodhisattvas.",
+        "Then Bhagavat having in the forenoon put on his undergarment, and having taken his bowl and cloak, entered the great city of Srāvastī to collect alms. Then Bhagavat, after he had gone to the great city of Srāvastī to collect alms, performed the act of eating, and having returned from his round in the afternoon, he put away his bowl and cloak, washed his feet, and sat down on the seat intended for him, crossing his legs, holding his body upright, and turning his reflection upon himself. Then many Bhikshus approached to where Bhagavat was, saluted his feet with their heads, turned three times round him to the right, and sat down on one side."
+      ]
+    },
+    {
+      "n": 2,
+      "title_vi": "Thiện Hiện Khởi Thỉnh",
+      "title_en": "Where should practitioners abide mentally, and how should they control their thoughts?",
+      "text_vi": [
+        "(Tu Bồ Đề là tiếng Phạn, nghĩa Hán là Thiện Hiện.)",
+        "Khi ấy, trưởng lão Tu Bồ Đề ở trong đại chúng từ chỗ ngồi đứng dậy, trịch vai áo tay phải, quỳ gối chân phải, chắp tay cung kính bạch Phật rằng: Hy hữu Thế Tôn! Như Lai khéo hộ niệm cho các Bồ Tát, khéo phó chúc cho các Bồ Tát. Bạch Thế Tôn! Những thiện nam tín nữ phát tâm Vô Thượng Chánh Đẳng Chánh Giác nên an trụ tâm như thế nào? Hàng phục tâm như thế nào?",
+        "Phật bảo: Lành thay! Lành thay! Tu Bồ Đề! Theo như ngươi nói, Như Lai khéo hộ niệm cho các Bồ Tát, khéo phó chúc cho các Bồ Tát. Nay ngươi hãy lắng nghe, ta sẽ vì ngươi nói rõ. Những thiện nam tín nữ phát tâm Vô Thượng Chánh Đẳng Chánh Giác nên an trụ tâm như vầy, hàng phục tâm như vầy.",
+        "-Bạch Thế Tôn, con rất mong được nghe."
+      ],
+      "text_en": [
+        "At that time the venerable Subhūti came to that assembly and sat down. Then the venerable Subhūti rising from his seat, putting his cloak on one shoulder, placing the right knee on the ground, and stretching his joined hands towards Bhagavat, said this to Bhagavat: \"It is wonderful, O Bhagavat, it is exceedingly wonderful, O Sugata, how much the noble-minded Bodhisattvas have been favoured by the highest favour of the Tathāgata, the holy and fully enlightened. It is wonderful, O Bhagavat, how much the noble-minded Bodhisattvas have been instructed by the highest instruction of the Tathāgata, the holy and fully enlightened. How then, O Bhagavat, should a son or a daughter of a good family, after having entered on the path of the Bodhisattvas, behave, how should he advance, and how should he restrain his thoughts?\"",
+        "After these words, Bhagavat said to the venerable Subhūti: \"Well said, well said, Subhūti! So it is, Subhūti; so it is, as you say: the noble-minded Bodhisattvas have been favoured by the highest favour of the Tathāgata; the noble-minded Bodhisattvas have been instructed by the highest instruction of the Tathāgata. Therefore, O Subhūti, listen and take it to heart, well and rightly. I shall tell you how any one who has entered on the path of the Bodhisattvas should behave, how he should advance, and how he should restrain his thoughts.\"",
+        "Then the venerable Subhūti spoke thus to the Bhagavat: \"So be it, O Bhagavat.\" And Bhagavat spoke thus:"
+      ]
+    },
+    {
+      "n": 3,
+      "title_vi": "Đại Thừa Chánh Tông",
+      "title_en": "The Bodhisattva's Vow",
+      "text_vi": [
+        "Phật bảo Tu Bồ Đề: Các Bồ Tát Ma Ha Tát nên hàng phục tâm như vầy: Tất cả các loài chúng sanh, hoặc noãn sanh, hoặc thai sanh, hoặc thấp sanh, hoặc hóa sanh, hoặc hữu sắc, hoặc vô sắc, hoặc hữu tướng, hoặc vô tướng, hoặc phi hữu tướng, hoặc phi vô tướng, ta đều khiến vào Vô Dư Niết Bàn mà diệt độ. Diệt độ vô lượng vô số chúng sanh như thế, mà thật ra chẳng có chúng sanh nào được diệt độ cả. Tại sao? Tu Bồ Đề! Nếu Bồ Tát có ngã tướng, nhơn tướng, chúng sanh tướng, thọ giả tướng ắt chẳng phải Bồ Tát."
+      ],
+      "text_en": [
+        "\"A Bodhisattva, O Subhūti, a great Being should thus frame his thought: As many beings as there are in this world of beings, comprehended under the term of beings — either born of eggs, or from a womb, or from moisture, or miraculously; with form, or without form; with name, or without name; or neither with nor without name — as far as any known world of beings is known — all these must be delivered by me in the perfect world of Nirvāna. And yet, after I have thus delivered immeasurable beings, not one single being has been delivered. And why? If, O Subhūti, a Bodhisattva had any idea of beings, he could not be called a Bodhisattva. And why? Because, O Subhūti, no one is to be called a Bodhisattva, for whom there should exist the idea of a being, the idea of a living being, or the idea of a person.\""
+      ]
+    },
+    {
+      "n": 4,
+      "title_vi": "Diệu Hạnh Vô Trụ",
+      "title_en": "Unattached practice of charity",
+      "text_vi": [
+        "-Lại nữa, Tu Bồ Đề! Bồ Tát ở nơi các pháp, ưng vô sở trụ mà hành việc bố thí, tức là chẳng trụ sắc bố thí, chẳng trụ thanh, hương, vị, xúc, pháp bố thí. Tu Bồ Đề! Bồ Tát bố thí nên chẳng trụ nơi tướng như thế. Tại sao? Nếu Bồ Tát chẳng trụ nơi tướng bố thí thì phước đức chẳng thể suy lường.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Hư không bên phương đông có thể suy lường chăng?",
+        "-Bạch Thế Tôn, không.",
+        "-Tu Bồ Đề! Hư không bên các phương nam, tây, bắc và trên, dưới có thể suy lường được chăng?",
+        "-Bạch Thế Tôn, không.",
+        "-Tu Bồ Đề! Bồ Tát bố thí chẳng trụ nơi tướng, phước đức cũng như vậy, chẳng thể suy lường. Tu Bồ Đề! Bồ Tát cần an trụ tâm như ta đã bảo."
+      ],
+      "text_en": [
+        "\"And again, O Subhūti, a Bodhisattva who gives a gift should not be supported by a thing, nor should he be supported anywhere. When he gives gifts he should not be supported by sight-objects, nor by sound-objects, nor by smell-objects, nor by taste-objects, nor by touch-objects, nor by mind-objects. For, O Subhūti, a noble-minded Bodhisattva should give gifts in such a manner that he should not be supported even by the idea of a sign. And why? Because, O Subhūti, the stock of merit of that Bodhisattva, who gives a gift unsupported, is not easy to measure. What do you think, O Subhūti, is it easy to measure the eastern part of space?\" Subhūti said: \"Not indeed, O Bhagavat.\" Bhagavat said: \"In like manner, is it easy to measure the southern, western, northern, the nadir, the zenith, the intermediate, and all the ten parts of space?\" Subhūti said: \"Not indeed, O Bhagavat.\" Bhagavat said: \"In the same manner, O Subhūti, the stock of merit of a noble-minded Bodhisattva, who gives a gift unsupported, is not easy to measure. And thus, O Subhūti, should a gift be given by a Bodhisattva, that he should not even be supported by the idea of a sign.\""
+      ]
+    },
+    {
+      "n": 5,
+      "title_vi": "Như Lý Thật Kiến",
+      "title_en": "Physical Characteristics of Buddhahood",
+      "text_vi": [
+        "-Tu Bồ Đề! Ý ngươi thế nào? Có thể nhờ thân tướng mà thấy Như Lai chăng?",
+        "-Bạch Thế Tôn, không. Chẳng thể nhờ thân tướng thấy được Như Lai. Tại sao? Như Lai nói thân tướng tức phi thân tướng.",
+        "-Phật bảo Tu Bồ Đề: Phàm tất cả tướng đều là hư vọng. Nếu thấy các tướng phi tướng, tức là thấy Như Lai."
+      ],
+      "text_en": [
+        "\"What do you think, O Subhūti, should a Tathāgata be seen by the possession of his signs?\" Subhūti said: \"Not indeed, O Bhagavat; a Tathāgata should not be seen by the possession of his signs. And why? Because, what has been preached by the Tathāgata as the possession of signs, that is indeed the possession of no-signs.\"",
+        "After this, Bhagavat spoke thus to the venerable Subhūti: \"Wherever there is, O Subhūti, the possession of signs, there is falsehood; wherever there is no possession of signs, there is no falsehood. Hence the Tathāgata is to be seen from no-signs as signs.\""
+      ]
+    },
+    {
+      "n": 6,
+      "title_vi": "Chánh Tín Hy Hữu",
+      "title_en": "The merit of true faith",
+      "text_vi": [
+        "Tu Bồ Đề Thưa rằng: Bạch Thế Tôn! Nếu có chúng sanh được nghe những lời nói, văn tự kể trên có thể sanh lòng tin chơn thật chăng? Phật bảo: Tu Bồ Đề, đừng nói vậy! Sau khi Như Lai diệt độ năm trăm năm về sau, từ tượng pháp cho đến mạt pháp, nếu có người tu phước trì giới đối với lời nói, văn tự kể",
+        "trên được sanh lòng tin, cho đó là thật. Phải biết người ấy đã nghe lời nói văn tự này, cho đến được một niệm sanh khởi lòng tin trong sạch, là vì đã từng gieo trồng thiện căn nơi muôn ngàn vô lượng Phật, chứ chẳng phải gieo trồng thiện căn nơi một Phật, hoặc ba, bốn, năm Phật. Tu Bồ Đề! Như Lai biết rõ, thấy rõ những chúng sanh ấy được vô lượng phước đức như thế. Tại sao? Vì những chúng sanh ấy chẳng còn có ngã tướng, nhơn tướng, chúng sanh tướng, thọ giả tướng, chẳng chấp pháp tướng, cũng chẳng chấp phi pháp tướng. Tại sao? Vì những chúng sanh ấy nếu khởi tâm chấp tướng (tiền trần) tức là dính mắc bốn tướng ngã, nhơn, chúng sanh, thọ giả. Nếu chấp pháp tướng (pháp trần) cũng là dính mắc bốn tướng ngã, nhơn, chúng sanh, thọ giả. Nếu chấp phi pháp tướng (là bóng phân biệt của pháp trần), cũng là dính mắc bốn tướng ngã, nhơn, chúng sanh, thọ giả. Vì thế chẳng nên chấp pháp, chẳng nên chấp phi pháp. Do nghĩa này Như Lai thường nói: Các Tỳ Kheo phải biết lời thuyết pháp của ta ví như chiếc bè qua sông, đến bờ thì phải bỏ bè; vậy pháp còn phải bỏ, huống là phi pháp!"
+      ],
+      "text_en": [
+        "After this, the venerable Subhūti spoke thus to the Bhagavat: \"Forsooth, O Bhagavat, will there be any beings in the future, in the last time, in the last moment, in the last 500 years, during the time of the decay of the good Law, who, when these very words of the Sūtras are being preached, will frame a true idea?\" The Bhagavat said: \"Do not speak thus, Subhūti. Yes, there will be some beings in the future, in the last time, in the last moment, in the last 500 years, during the decay of the good Law, who will frame a true idea when these very words are being preached. \"And again, O Subhūti, there will be noble-minded Bodhisattvas, in the future, in the last time, in the last moment, in the last 500 years, during the decay of the good Law, there will be strong and good and wise beings, who, when these very words of the Sūtras are being preached, will frame a true idea. But those noble-minded Bodhisattvas, O Subhūti, will not have served one Buddha only, and the stock of their merit will not have been accumulated under one Buddha only; on the contrary, O Subhūti, those noble-minded Bodhisattvas will have served many hundred thousands of Buddhas, and the stock of their merit will have been accumulated under many hundred thousands of Buddhas; and they, when these very words of the Sūtras are being preached, will obtain one and the same faith. They are known, O Subhūti, by the Tathāgata through his Buddha-knowledge; they are seen, O Subhūti, by the Tathāgata through his Buddha-eye; they are understood, O Subhūti, by the Tathāgata. All these, O Subhūti, will produce and will hold fast an immeasurable and innumerable stock of merit. And why? Because, O Subhūti, there does not exist in those noble-minded Bodhisattvas the idea of self, there does not exist the idea of a being, the idea of a living being, the idea of a person. Nor does there exist, O Subhūti, for these noble-minded Bodhisattvas the idea of quality, nor of no-quality. Neither does there exist, O Subhūti, any idea or no-idea. And why? Because, O Subhūti, if there existed for these noble-minded Bodhisattvas the idea of quality, then they would believe in a self, they would believe in a being, they would believe in a living being, they would believe in a person. And if there existed for them the idea of no-quality, even then they would believe in a self, they would believe in a being, they would believe in a living being, they would believe in a person. And why? Because, O Subhūti, neither quality nor no-quality is to be accepted by a noble-minded Bodhisattva. Therefore this hidden saying has been preached by the Tathāgata: 'By those who know the teaching of the Law, as like unto a raft, all qualities indeed must be abandoned; much more no-qualities.'\""
+      ]
+    },
+    {
+      "n": 7,
+      "title_vi": "Vô Đắc Vô Thuyết",
+      "title_en": "No attainment, no teaching",
+      "text_vi": [
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như Lai có chứng đắc Vô Thượng Chánh Đẳng Chánh Giác chăng? Như Lai có thuyết pháp chăng?",
+        "-Tu Bồ Đề đáp: Như con hiểu nghĩa của Phật nói thì chẳng có pháp nhất định gọi là pháp Vô Thượng Chánh Đẳng Chánh Giác, cũng chẳng có pháp nhất định cho Như Lai thuyết. Tại sao? Vì pháp của Như Lai thuyết đều chẳng thể chấp thật, chẳng thể nói là pháp, là phi pháp hay phi phi pháp. Tại sao? Vì tất cả hiền thánh đều dựa theo pháp vô vi mà nói có sai biệt."
+      ],
+      "text_en": [
+        "And again Bhagavat spoke thus to the venerable Subhūti: \"What do you think, O Subhūti, is there anything that was known by the Tathāgata under the name of the highest perfect knowledge, or anything that was taught by the Tathāgata?\"",
+        "After these words, the venerable Subhūti spoke thus to Bhagavat: \"As I, O Bhagavat, understand the meaning of the preaching of the Bhagavat, there is nothing that was known by the Tathāgata under the name of the highest perfect knowledge, nor is there anything that is taught by the Tathāgata. And why? Because that thing which was known or taught by the Tathāgata is incomprehensible and inexpressible. It is neither a thing nor no-thing. And why? Because the holy persons are of imperfect power.\""
+      ]
+    },
+    {
+      "n": 8,
+      "title_vi": "Y Pháp Xuất Sanh",
+      "title_en": "Real merit has no merit",
+      "text_vi": [
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như có người đem thất bửu đầy khắp cõi tam thiên đại thiên thế giới dùng để bố thí, người ấy được phước đức nhiều chăng?",
+        "-Tu Bồ Đề đáp: Bạch Thế Tôn, rất nhiều. Tại sao? Phước đức ấy tức phi phước đức tánh, nên Như Lai nói là phước đức nhiều.",
+        "-Phật bảo: Nếu có người thọ trì (tín thọ mà thực hành) Kinh này, cho đến chỉ thực hành theo tứ cú kệ rồi giảng cho người khác nghe, thì phước đức lại nhiều hơn người kia. Tại sao? Tu Bồ Đề! Tất cả chư Phật và pháp Vô Thượng Chánh Đẳng Chánh Giác của chư Phật đều từ Kinh này ra. Tu Bồ Đề, gọi là Phật pháp, tức phi Phật pháp."
+      ],
+      "text_en": [
+        "Bhagavat said: \"What do you think, O Subhūti, if a son or daughter of a good family were to fill this sphere of a million million worlds with the seven treasures, and were to give it as a gift to the holy and enlightened Tathāgatas, would that son or daughter of a good family on the strength of this produce a large stock of merit?\"",
+        "Subhūti said: \"Yes, a large one, O Bhagavat; yes, a large one, O Sugata. And why? Because what was preached as a stock of merit by the Tathāgata, that was preached as no-stock of merit by the Tathāgata; therefore it is called a stock of merit.\"",
+        "Bhagavat said: \"And if another son or daughter of a good family were to take from this treatise of the Law, one Gāthā of four lines only, and were to teach it and explain it to others, that son or daughter of a good family would on the strength of this produce a larger stock of merit, immeasurable and innumerable. And why? Because, O Subhūti, the highest perfect knowledge of the holy and fully enlightened Tathāgatas is produced from it. Because the blessed Buddhas are produced from it. And why? Because, O Subhūti, what were spoken of as the qualities of Buddha, the qualities of Buddha indeed, O Subhūti, they were spoken of by the Tathāgata as no-qualities of Buddha, and therefore they are called the qualities of Buddha.\""
+      ]
+    },
+    {
+      "n": 9,
+      "title_vi": "Nhất Tướng Vô Tướng",
+      "title_en": "The four lesser vehicle realizations",
+      "text_vi": [
+        "-Tu Bồ Đề! Ý ngươi thế nào? Tu Đà Hoàn có thể nghĩ rằng \"Ta đắc quả Tu Đà Hoàn\" chăng?",
+        "-Tu Bồ Đề đáp: Bạch Thế Tôn, không ạ. Tại sao? Tu Đà Hoàn gọi là Nhập Lưu mà vô sở nhập; chẳng nhập sắc, thanh, hương, vị, xúc, pháp, ấy gọi là Tu Đà Hoàn.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Tư Đà Hàm có thể nghĩ rằng \"Ta đắc quả Tư Đà Hàm\" chăng?",
+        "-Bạch Thế Tôn, không ạ. Tại sao? Tư Đà Hàm gọi là Nhất Vãng Lai mà thật chẳng vãng lai, ấy gọi là Tư Đà Hàm.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? A Na Hàm có thể nghĩ rằng \"Ta đắc quả A Na Hàm\" chăng?",
+        "-Bạch Thế Tôn, không. Tại sao? A Na Hàm gọi là Bất Lai mà thật chẳng phải bất lai, ấy gọi là A Na Hàm.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? A La Hán có thể nghĩ rằng \"Ta đắc đạo A La Hán\" chăng?",
+        "-Bạch Thế Tôn, không. Tại sao? Thật chẳng có pháp gọi là A La Hán. Thế Tôn! Nếu A La Hán nghĩ rằng \"Ta đắc đạo A La Hán\", tức là dính mắc bốn tướng ngã, nhơn, chúng sanh, thọ giả. Thế Tôn! Phật nói con đắc Vô Tranh Tam Muội là hạng nhất trong loài người, là hạng nhất trong bậc ly dục A La Hán. Thế Tôn! Nhưng con nghĩ rằng con là ly dục A La Hán. Thế Tôn, nếu con nghĩ rằng con đắc đạo A La Hán, thì Thế Tôn chẳng nói Tu Bồ Đề là một hành giả thanh tịnh hạnh. Vì Tu Bồ Đề vốn là vô sở hành, nên mới gọi Tu Bồ Đề là hành giả thanh tịnh hạnh."
+      ],
+      "text_en": [
+        "\"What do you think, O Subhūti, does a Srōtāpanna think in this wise: The fruit of Srōtāpatti has been obtained by me?\" Subhūti said: \"Not indeed, O Bhagavat. And why? Because, O Bhagavat, he has not obtained any new quality. Therefore he is called a Srōtāpanna. He has not obtained any sight-object, nor sound-object, nor smell-object, nor taste-object, nor touch-object, nor mind-object; therefore he is called a Srōtāpanna. If, O Bhagavat, a Srōtāpanna were to think in this wise: The fruit of Srōtāpatti has been obtained by me; this would be believing in a self, believing in a being, believing in a living being, believing in a person.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, does a Sakridāgāmin think in this wise: The fruit of a Sakridāgāmin has been obtained by me?\" Subhūti said: \"Not indeed, O Bhagavat. And why? Because he is not an allegory who has obtained once-returning; therefore he is called a Sakridāgāmin.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, does an Anāgāmin think in this wise: The fruit of an Anāgāmin has been obtained by me?\" Subhūti said: \"Not indeed, O Bhagavat. And why? Because there is no quality, O Bhagavat, that is called Anāgāmin. Therefore he is called an Anāgāmin.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, does an Arhat think in this wise: The fruit of an Arhat has been obtained by me?\" Subhūti said: \"Not indeed, O Bhagavat. And why? Because, O Bhagavat, there is no thing called Arhat. If, O Bhagavat, an Arhat were to think in this wise: The fruit of an Arhat has been obtained by me; this would be believing in a self, believing in a being, believing in a living being, believing in a person. And why? I have been pointed out, O Bhagavat, by the holy and fully enlightened Tathāgata as the foremost of those who dwell in peace. I am, O Bhagavat, an Arhat, freed from all passions, and yet, O Bhagavat, I do not think in this wise: I am an Arhat and freed from all passions. If, O Bhagavat, I should think in this wise, that the state of an Arhat has been obtained by me, then the Tathāgata would not have said: 'Subhūti, the son of a good family, the foremost of those who dwell in peace, does not dwell anywhere; therefore he is called a dweller in peace, a dweller in peace indeed!'\""
+      ]
+    },
+    {
+      "n": 10,
+      "title_vi": "Trang Nghiêm Tịnh Độ",
+      "title_en": "Arousing the Pure Aspiration without Abiding",
+      "text_vi": [
+        "-Phật bảo: Tu Bồ Đề! Ý ngươi thế nào? Xưa kia Như Lai ở nơi Phật Nhiên Đăng có đắc pháp gì chăng?",
+        "-Bạch Thế Tôn, không. Như Lai ở nơi Phật Nhiên Đăng thật vô sở đắc.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Bồ Tát có trang nghiêm Phật độ chăng?",
+        "-Bạch Thế Tôn, không. Tại sao? Nói trang nghiêm Phật độ, tức phi trang nghiêm, thị danh trang nghiêm (nghĩa ba câu).",
+        "-Cho nên Tu Bồ Đề! Chư Bồ Tát Ma Ha Tát nên sanh tâm trong sạch như thế, là chẳng nên khởi tâm trụ sắc, chẳng nên khởi tâm trụ thanh, hương, vị, xúc, pháp, ưng vô sở trụ mà sanh kỳ tâm.",
+        "-Tu Bồ Đề! Ví như có người thân như núi chúa Tu Di, ý ngươi thế nào? Thân ấy có đại chăng?",
+        "-Bạch Thế Tôn, rất đại. Tại sao? Phật nói phi thân thị danh đại thân (Chữ đại ở đây là siêu việt số lượng)."
+      ],
+      "text_en": [
+        "Bhagavat said: \"What do you think, O Subhūti, is there anything which the Tathāgata has adopted from the Tathāgata Dīpankara as the Law?\" Subhūti said: \"Not indeed, O Bhagavat, there is nothing which the Tathāgata has adopted from the Tathāgata Dīpankara as the Law.\"\n\nBhagavat said: \"If, O Subhūti, a Bodhisattva should say: 'I shall create numbers of worlds,' he would say what is untrue. And why? Because, O Subhūti, when the Tathāgata preached numbers of worlds, numbers of worlds indeed! they were preached by him as no-numbers. Therefore they are called numbers of worlds. \"Therefore, O Subhūti, a noble-minded Bodhisattva should in this wise frame an unsupported thought, that is, a thought which is nowhere supported, a thought unsupported by sights, sounds, smells, tastes, touchables, or mind-objects. \"Suppose, O Subhūti, there were a man endowed with a body, a large body, so that he had a bodily existence like Sumeru, the king of mountains. What do you think, O Subhūti, would his body be large?\" Subhūti said: \"Yes, O Bhagavat, yes, O Sugata, his body would be large. And why? Because, what was preached, O Bhagavat, as no-body by the Tathāgata, that was preached as a large body, and therefore it is called a large body.\""
+      ]
+    },
+    {
+      "n": 11,
+      "title_vi": "Vô Vi Phước Thắng",
+      "title_en": "Merits of Memorizing this Sutra (#1)",
+      "text_vi": [
+        "-Tu Bồ Đề! Như có nhiều sông Hằng bằng số cát trong một sông Hằng. Ý ngươi thế nào? Số cát ở trong những sông Hằng ấy có phải nhiều chăng?",
+        "-Tu Bồ Đề đáp: Bạch Thế Tôn, rất nhiều. Chỉ những sông Hằng ấy cũng nhiều vô số rồi, huống chi là cát.",
+        "-Tu Bồ Đề! Nay ta nói thật cho nghe, như có thiện nam tín nữ, đem thất bửu chứa đầy các đại thiên thế giới bằng số cát kể trên dùng để bố thí, được phước nhiều chăng?",
+        "-Bạch Thế Tôn, rất nhiều. Phật bảo Tu Bồ Đề: Nếu có thiện nam tín nữ thọ trì Kinh này, cho đến chỉ thực hành theo tứ cú kệ, rồi giảng cho người khác nghe, thì phước đức lại nhiều hơn người kia."
+      ],
+      "text_en": [
+        "Bhagavat said: \"What do you think, O Subhūti, if there were as many Gangā rivers as there are grains of sand in the large river Gangā, would the grains of sand be many?\" Subhūti said: \"Those Gangā rivers would indeed be many, much more the grains of sand in those Gangā rivers.\" Bhagavat said: \"I tell you, O Subhūti, I announce to you, if a woman or man were to fill with the seven treasures as many worlds as there would be grains of sand in those Gangā rivers and present them as a gift to the holy and fully enlightened Tathāgatas — what do you think, O Subhūti, would that woman or man on the strength of this produce a large stock of merit?\" Subhūti said: \"Yes, O Bhagavat, yes, O Sugata, that woman or man would on the strength of this produce a large stock of merit, immeasurable and innumerable.\" Bhagavat said: \"And if, O Subhūti, a woman or man having filled so many worlds with the seven treasures should give them as a gift to the holy and enlightened Tathāgatas, and if another son or daughter of a good family, after taking from this treatise of the Law one Gāthā of four lines only, should fully teach others and explain it, he, indeed, would on the strength of this produce a larger stock of merit, immeasurable and innumerable.\""
+      ]
+    },
+    {
+      "n": 12,
+      "title_vi": "Tôn Trọng Chánh Giáo",
+      "title_en": "Merits of Memorizing this Sutra (#2)",
+      "text_vi": [
+        "-Lại nữa, Tu Bồ Đề! Bất cứ nơi nào có thuyết Kinh này, cho đến chỉ thuyết tứ cú kệ, phải biết nơi đó tất cả thế gian, trời, người, a tu la đều nên cúng dường như tháp miếu của Phật, huống chi có người được thọ trì đọc tụng cả Kinh này. Tu Bồ Đề! Nên biết người ấy thành tựu pháp hy hữu tối thượng hạng nhất. Vậy phàm nơi nào có kinh điển này tức là có Phật, được phật tử tôn trọng."
+      ],
+      "text_en": [
+        "\"Then again, O Subhūti, that part of the world in which, after taking from this treatise of the Law one Gāthā of four lines only, it should be preached or explained, would be like a Kaitya for the whole world of gods, men, and spirits; what should we say then of those who learn the whole of this treatise of the Law to the end, who repeat it, understand it, and fully explain it to others? They, O Subhūti, will be endowed with the highest wonder. And in that place, O Subhūti, there dwells the teacher, or one after another holding the place of the wise preceptor.\""
+      ]
+    },
+    {
+      "n": 13,
+      "title_vi": "Như Pháp Thọ Trì",
+      "title_en": "Naming of the sūtra",
+      "text_vi": [
+        "-Khi ấy Tu Bồ Đề thưa rằng: Bạch Thế Tôn! Kinh này nên đặt tên gì? Chúng con phải thọ trì như thế nào?",
+        "-Phật bảo Tu Bồ Đề: Kinh này tên là Kim Cang Bát Nhã Ba La Mật, ngươi cứ theo tên gọi thọ trì. Tại sao? Tu Bồ Đề, Phật nói Bát Nhã Ba La Mật, tức phi Bát Nhã Ba La Mật, thị danh Bát Nhã Ba La Mật (đây cũng là nghĩa ba câu đã được giải ở trên).",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như Lai có thuyết pháp chăng?",
+        "-Bạch Thế Tôn, Như Lai vô sở thuyết.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Tất cả vi trần trong tam thiên đại thiên thế giới có nhiều chăng?",
+        "-Tu Bồ Đề thưa: Bạch Thế Tôn, rất nhiều.",
+        "-Tu Bồ Đề! Như Lai nói những vi trần ấy tức phi vi trần, thị danh vi trần. Như Lai nói thế giới tức phi thế giới, thị danh thế giới (nghĩa ba câu). Tu Bồ Đề! Ý ngươi thế nào? Có thể nhờ ba mươi hai tướng thấy Như Lai chăng?",
+        "-Bạch Thế Tôn, không. Chẳng thể nhờ ba mươi hai tướng thấy được Như Lai. Tại sao? Như Lai nói ba mươi hai tướng tức là phi tướng, thị danh ba mươi hai tướng (nghĩa ba câu).",
+        "-Tu Bồ Đề! Như có thiện nam tín nữ đem thân mạng nhiều bằng số cát sông Hằng dùng để bố thí; với người thọ trì kinh này, cho đến chỉ thực hành theo tứ cú kệ và giảng cho người khác nghe, thì được phước hơn người kia rất nhiều."
+      ],
+      "text_en": [
+        "After these words, the venerable Subhūti spoke thus to Bhagavat: \"O Bhagavat, how is this treatise of the Law called, and how can I learn it?\" After this, Bhagavat spoke thus to the venerable Subhūti: \"This treatise of the Law, O Subhūti, is called the Prajñāpāramitā (Transcendent Wisdom), and you should learn it by that name. And why? Because, O Subhūti, what was preached by the Tathāgata as the Prajñāpāramitā, that was preached by the Tathāgata as no-Pāramitā. Therefore it is called the Prajñāpāramitā. \"What do you think, O Subhūti, is there anything that was preached by the Tathāgata?\" Subhūti said: \"Not indeed, O Bhagavat, there is nothing that was preached by the Tathāgata.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, is there much dust in the sphere of a million million worlds?\" Subhūti said: \"Yes, O Bhagavat, yes, O Sugata, there is much dust. And why? Because, what was preached as dust by the Tathāgata, that was preached as no-dust by the Tathāgata; therefore it is called dust. And what was preached as the sphere of worlds, that was preached by the Tathāgata as no-sphere of worlds; therefore it is called the sphere of worlds.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, is a holy and fully enlightened Tathāgata to be seen by his thirty-two signs?\" Subhūti said: \"Not indeed, O Bhagavat. And why? Because, what was preached as the thirty-two signs by the Tathāgata, that was preached by the Tathāgata as no-signs; therefore they are called the thirty-two signs.\"",
+        "Bhagavat said: \"If, O Subhūti, a woman or man were day by day to sacrifice as many lives as there are grains of sand in the river Gangā, and if in this way they were to sacrifice their lives for as many kalpas as there are grains of sand in the river Gangā, and if another man, after hearing this treatise of the Law, should not oppose it, then the latter would on the strength of this produce a larger stock of merit, immeasurable and innumerable. What should we say then of him who after having written it, learns it, remembers it, understands it, and fully explains it to others?\""
+      ]
+    },
+    {
+      "n": 14,
+      "title_vi": "Ly Tướng Tịch Diệt",
+      "title_en": "True characteristics are not characteristics",
+      "text_vi": [
+        "-Bấy giờ Tu Bồ Đề nghe Phật thuyết Kinh này, hiểu thấu nghĩa thâm sâu, xúc động chảy nước mắt mà bạch Phật rằng: Hy hữu Thế Tôn! Phật thuyết kinh điển thâm sâu như thế, con từ khi được huệ nhãn đến nay, chưa từng được nghe Kinh như vậy. Bạch Thế Tôn! Lại nếu có người nghe được Kinh này lòng tin trong sạch, liền sanh thật tướng, phải biết ngườì ấy thành tựu được công đức hy hữu hạng nhất. Bạch Thế Tôn! Đây nói thật tướng tức là phi tướng, cho nên Như Lai nói giả danh thật tướng (nghĩa ba câu). Bạch Thế Tôn! Nay con được nghe Kinh này tín, giải, thọ trì chẳng cho là khó. Nếu năm trăm năm về sau, đời vị lai có chúng sanh nghe được Kinh này, tín, giải, thọ trì thì người ấy là hy hữu hạng nhất. Tại sao? Vì người ấy vô ngã tướng, nhơn tướng, chúng sanh tướng, thọ giả tướng. Tại sao? Vì ngã tướng tức là phi tướng, nhơn tướng, chúng sanh tướng, thọ giả tướng cũng là phi tướng. Tại sao? Lìa tất cả chư tướng, tức gọi là chư Phật.",
+        "-Phật bảo Tu Bồ Đề: Đúng thế! Đúng thế! Lại nếu có người được nghe Kinh này mà chẳng kinh ngạc, chẳng khiếp sợ, phải biết người ấy rất là hy hữu. Tại sao? Tu Bồ Đề! Như Lai nói đệ nhất Ba La Mật, tức phi đệ nhất Ba La Mật, thị danh đệ nhất Ba La Mật (nghĩa ba câu). Tu Bồ Đề! Như Lai nói nhẫn nhục Ba La Mật, tức phi nhẫn nhục Ba La Mật, thị danh nhẫn nhục Ba La Mật. Tại sao? Tu Bồ Đề! Như ta xưa kia bị vua Ca Lợi xẻ nát thân thể, lúc đó ta vô ngã tướng, nhơn tướng, chúng sanh tướng, thọ giả tướng. Tại sao? Vì xưa kia khi ta bị phanh xé thân thể từng miếng, nếu có ngã tướng, nhơn tướng, chúng sanh tướng, thọ giả tướng thì phải sanh tâm sân hận. Tu Bồ Đề! Nhớ lại kiếp quá khứ, ta làm tiên nhẫn nhục trãi qua năm trăm đời, những đời ấy đều vô ngã tướng, nhơn tướng, chúng sanh tướng, thọ giả tướng. Tu Bồ Đề! Vì thế Bồ Tát phát tâm Vô Thượng Chánh Đẳng Chánh Giác phải lìa tất cả tướng. Chẳng nên sanh tâm trụ nơi sắc, và cũng chẳng nên sanh tâm trụ nơi thanh, hương, vị, xúc, pháp, nên sanh tâm vô sở trụ; nếu tâm có trụ tức là phi trụ, thị danh tâm trụ (nghĩa ba câu). Cho nên Phật nói tâm của Bồ Tát chẳng nên trụ nơi sắc bố thí, chẳng nên trụ nơi thanh, hương, vị, xúc, pháp bố thí. Tu Bồ Đề! Bồ Tát vì lợi ích tất cả chúng sanh, cần phải bố thí như thế. Như Lai nói Tất cả các tướng tức là phi tướng, lại nói Tất cả chúng sanh tức phi chúng sanh. Tu Bồ Đề! Như Lai là người chơn ngữ, thật ngữ, như ngữ, bất cuống ngữ, bất dị ngữ. Tu Bồ Đề! Pháp của Như Lai chứng đắc, ấy là pháp vô thật vô hư. Tu Bồ Đề! Nếu tâm của Bồ Tát trụ nơi pháp mà hành việc bố thí, thì cũng như người vào chỗ tối chẳng thấy gì cả. Nếu tâm của Bồ Tát chẳng trụ nơi pháp mà hành việc bố thí, thì cũng như người có mắt dưới ánh sáng mặt trời, tất cả thấy rõ đủ thứ sắc tướng.",
+        "Tu Bồ Đề! Về đời sau này, nếu có thiện nam tín nữ thọ trì, đọc tụng Kinh này, thì trí huệ của Như Lai biết rõ người ấy, thấy rõ người ấy, đều được thành tựu công đức vô lượng vô biên."
+      ],
+      "text_en": [
+        "\"And again, O Subhūti, this treatise of the Law is incomprehensible and incomparable. And this treatise of the Law has been preached by the Tathāgata for the benefit of those beings who entered on the foremost path, and who entered on the best path. And those who will learn this treatise of the Law, who will remember it, recite it, understand it, and fully explain it to others, they are known, O Subhūti, by the Tathāgata through his Buddha-knowledge, they are seen, O Subhūti, by the Tathāgata through his Buddha-eye. All these beings, O Subhūti, will be endowed with an immeasurable stock of merit, they will be endowed with an incomprehensible, incomparable, immeasurable and unmeasured stock of merit. All these beings, O Subhūti, will equally remember the Bodhi, will recite it, and understand it. And why? Because it is not possible, O Subhūti, that this treatise of the Law should be heard by beings of little faith, by those who believe in self, in beings, in living beings, and in persons. It is impossible that this treatise of the Law should be heard by beings who have not acquired the knowledge of Bodhisattvas, or that it should be learned, remembered, recited, and understood by them. The thing is impossible. \"And again, O Subhūti, that part of the world in which this Sūtra will be propounded, will have to be honoured by the whole world of gods, men, and evil spirits, will have to be worshipped, and will become like a Kaitya.\""
+      ]
+    },
+    {
+      "n": 15,
+      "title_vi": "Trì Kinh Công Đức",
+      "title_en": "The sūtra is not for lesser vehicle practitioners",
+      "text_vi": [
+        "-Tu Bồ Đề! Nếu có thiện nam tín nữ, buổi sáng bố thí thân thể nhiều bằng số cát sông Hằng, buổi trưa lại bố thí thân thể nhiều bằng số cát sông Hằng, buổi chiều cũng bố thí thân thể nhiều bằng số cát sông Hằng, cứ bố thí thân thể như thế cho đến vô lượng trăm, nghìn, muôn ức kiếp. Với người nghe kinh điển này lòng tin vững chắc, thì được phước nhiều hơn người kia, huống chi lại còn biên chép, thọ trì, đọc tụng, giảng giải cho người khác nghe. Tu Bồ Đề! Nói tóm lại, Kinh này có công đức vô biên, bất khả tư nghì, chẳng thể suy lường. Như Lai vì người phát tâm đại thừa và người phát tâm tối thượng thừa mà thuyết. Nếu có người nào hay thọ trì đọc tụng, phổ biến cho người, thì Như Lai biết rõ người ấy, thấy rõ người ấy đều được thành tựu vô biên công đức, bất khả tư nghì, chẳng thể suy lường. Những người như thế mới là gánh vác được đạo Vô Thượng Chánh Đẳng Chánh Giác của Như Lai. Tại sao? Tu Bồ Đề! Nếu người ưa pháp tiểu thừa, dính mắc ngã kiến, nhơn kiến, chúng sanh kiến, thọ giả kiến (chẳng ngoài sáu mươi hai kiến chấp), thì chẳng thể tín thọ, đọc tụng Kinh này và giảng giải cho người khác nghe. Tu Bồ Đề! Bất cứ nơi nào, nếu có Kinh này, tất cả thế gian, trời, người, a tu la, đều nên cúng dường. Phải biết chỗ đó chính là tháp Phật, đều nên cung kính lễ bái, dùng các thứ hương hoa rải quanh chỗ đó."
+      ],
+      "text_en": [
+        "\"And yet, O Subhūti, those sons and daughters of a good family, who will learn these very Sūtras, who will remember them, recite, and understand them, they will be despised and made little of. And why? Because, whatever evil deeds these beings have done in a former birth, these evil deeds are destined to lead them to the lower world; but in consequence of their being despised and made little of at the time of their present birth, the evil deeds of their former births will be destroyed. \"I remember, O Subhūti, in the past, during innumerable and infinite kalpas, before I met the Tathāgata Dīpankara, the holy and fully enlightened, I met 84,000 millions of niyutas of Buddhas, whom I pleased, and after pleasing them did not leave them. But, O Subhūti, if the stock of merit of that person were compared with the stock of merit of those who in the last time, the last moment, the last 500 years, during the time of the decay of the good Law, will learn these very Sūtras, remember them, recite them, and understand them, it does not come to one-hundredth part, or to one-thousandth part; it does not bear number, nor fraction, nor counting, nor comparison, nor approach, nor analogy. \"And if, O Subhūti, I were to tell you the stock of merit of that son or daughter of a good family, and how large a stock of merit that son or daughter of a good family will produce, and hold fast at that time, people would become distracted and their thoughts would become bewildered. And again, O Subhūti, as this treatise of the Law has been preached by the Tathāgata as incomprehensible and incomparable, a result also incomprehensible and incomparable must be expected from it.\""
+      ]
+    },
+    {
+      "n": 16,
+      "title_vi": "Năng Tịnh Nghiệp Chướng",
+      "title_en": "Purgation through suffering of bad karma",
+      "text_vi": [
+        "-Lại nữa, Tu Bồ Đề! Như thiện nam tín nữ thọ trì đọc tụng Kinh này, nếu bị người khinh rẽ, thì những nghiệp nhân đời trước đáng lẽ phải đọa ác đạo, vì nay bị người đời khinh rẽ, nên những nghiệp nhân đời trước liền được tiêu diệt, lại còn được đắc đạo Vô Thượng Chánh Đẳng Chánh Giác. Tu Bồ Đề! Ta nhớ đời quá khứ, trước Phật Nhiên Đăng vô lượng vô số kiếp, được gặp tám trăm bốn nghìn muôn ức na do tha chư Phật, ta đều cúng dường thờ phụng, chẳng bỏ sót Phật nào. Lại, nếu có người đời mạt kiếp hay thọ trì đọc tụng Kinh này, được",
+        "nhiều công đức, đem công đức cúng dường chư Phật của ta so với công đức ấy, chẳng bằng một phần trăm, một phần nghìn, muôn ức, cho đến toán số, thí dụ đều chẳng thể sánh bằng. Tu Bồ Đề! Nếu ở đời mạt kiếp, có thiện nam tín nữ thọ trì đọc tụng Kinh này, được công đức vô lượng. Nếu ta kể ra hết, hoặc có người nghe rồi tâm liền cuồng loạn, nghi ngờ chẳng tin. Tu Bồ Đề! Phải biết ý nghĩa Kinh này bất khả tư nghì, quả báo cũng bất khả tư nghì."
+      ],
+      "text_en": [
+        "After this, the venerable Subhūti spoke thus to the Bhagavat: \"O Bhagavat, how should a son or a daughter of a good family, after having entered on the path of the Bodhisattvas, behave, how should he advance, and how should he restrain his thoughts?\"",
+        "Bhagavat said: \"A son or daughter of a good family, O Subhūti, who has entered on the path of the Bodhisattvas, should thus frame his thought: All beings must be delivered by me in the perfect world of Nirvāna; and yet, after I have thus delivered all beings, no being has been delivered. And why? Because, O Subhūti, if a Bodhisattva had any idea of beings, he could not be called a Bodhisattva, and so on from the idea of a living being to the idea of a person; he could not be called a Bodhisattva. And why? Because, O Subhūti, there is no thing which has entered on the path of the Bodhisattvas. What do you think, O Subhūti, is there anything which the Tathāgata has adopted from the Tathāgata Dīpankara as the highest perfect knowledge?\" The venerable Subhūti said: \"As I understand the meaning of the preaching of the Bhagavat, there is nothing which has been adopted by the Tathāgata from the Tathāgata Dīpankara as the highest perfect knowledge.\"\n\nAfter this, Bhagavat said: \"So it is, Subhūti; so it is. There is not, O Subhūti, anything which has been adopted by the Tathāgata from the Tathāgata Dīpankara as the highest perfect knowledge. And if, O Subhūti, anything had been adopted by the Tathāgata, the Tathāgata Dīpankara would not have prophesied of me, saying: 'Thou, O boy, wilt be in the future the Tathāgata called Sākyamuni, the holy, the fully enlightened.' Because then, O Subhūti, there is nothing that has been adopted by the holy and fully enlightened Tathāgata as the highest perfect knowledge, therefore I have been prophesied by the Tathāgata Dīpankara, saying: 'Thou, O boy, wilt be in the future the Tathāgata called Sākyamuni, the holy, the fully enlightened.' \"And why, O Subhūti, is he called a Tathāgata? Because he is one who has 'thus gone,' and who has 'thus come'; therefore he is called a Tathāgata, the holy, the fully enlightened. And why, O Subhūti, is he called a Tathāgata? Because he has known the Law of Tathāgata, and has applied the Law of Tathāgata. And why, O Subhūti, is he called a Tathāgata? Because, O Subhūti, what has been preached as Tathāgata-hood was preached by the Tathāgata as no-Tathāgata-hood; therefore it is called Tathāgata-hood. For, O Subhūti, if a Tathāgata should conceive the idea that he had produced the highest perfect knowledge, then the Tathāgata would believe in a self, a being, a living being, and a person. And what the Tathāgata calls his own self, that was called no-self by the Tathāgata. What the Tathāgata calls self, self indeed, O Subhūti, is no-self. Therefore the Tathāgata says, all things are selfless, all things are without life, without manhood, without a personality.\""
+      ]
+    },
+    {
+      "n": 17,
+      "title_vi": "Cứu Kính Vô Ngã",
+      "title_en": "Defining the bodhisattva",
+      "text_vi": [
+        "Lúc bấy giờ, Tu Bồ Đề thưa rằng: Bạch Thế Tôn! Những thiện nam tín nữ phát tâm Vô Thượng Chánh Đẳng Chánh Giác nên an trụ tâm như thế nào? Hàng phục tâm như thế nào? Phật bảo Tu Bồ Đề: Những thiện nam tín nữ phát tâm Vô Thượng Chánh Đẳng Chánh Giác, nên sanh tâm như thế này: Ta phải diệt độ cho tất cả chúng sanh, diệt độ tất cả chúng sanh rồi mà chẳng có một chúng sanh nào được diệt độ. Tại sao? Tu Bồ Đề! Nếu Bồ Tát có ngã tướng, nhơn tướng, chúng sanh tướng, thọ giả tướng thì chẳng phải Bồ Tát. Tại sao? Tu Bồ Đề! Vì thật chẳng có pháp gì để phát tâm Vô Thượng Chánh Đẳng Chánh Giác. Tu Bồ Đề! Ý ngươi thế nào? Như Lai ở nơi Phật Nhiên Đăng có đắc pháp Vô Thượng Chánh Đẳng Chánh Giác chăng?",
+        "-Bạch Thế Tôn, không. Theo con hiểu nghĩa của Phật nói, Như Lai ở nơi Phật Nhiên Đăng thật chẳng có đắc pháp Vô Thượng Chánh Đẳng Chánh Giác. Phật bảo: Đúng thế! Đúng thế! Tu Bồ Đề! Như Lai thật chẳng đắc pháp Vô Thượng Chánh Đẳng Chánh Giác. Tu Bồ Đề! Nếu Như Lai có đắc pháp Vô Thượng Chánh Đẳng Chánh Giác thì Phật Nhiên Đăng chẳng thọ ký cho ta rằng \"Về đời sau ngươi sẽ được thành Phật, hiệu là Thích Ca Mâu Ni\". Bởi thật chẳng có đắc pháp Vô Thượng Chánh Đẳng Chánh Giác, nên Phật Nhiên Đăng mới thọ ký cho ta rằng \"Về đời sau ngươi sẽ được thành Phật, hiệu là Thích Ca Mâu Ni.\" Tại sao? Nói Như Lai tức là các pháp như nghĩa. Nếu có người nói rằng Như lai đắc Vô Thượng Chánh Đẳng Chánh Giác là chẳng đúng như nghĩa. Tu Bồ Đề! Vì thật ra Phật chẳng đắc pháp Vô Thượng Chánh Đẳng Chánh Giác. Tu Bồ Đề! Nói Như Lai đắc Vô Thượng Chánh Đẳng Chánh Giác, ở trong đó vô thật vô hư. Cho nên Như Lai nói \"Tất cả các pháp đều là Phật pháp.\" Tu Bồ Đề! Nói tất cả pháp, tức phi tất cả pháp, thị danh tất cả pháp (nghĩa ba câu). Tu Bồ Đề! Ví như thân người cao lớn đã kể trên, nghĩa là siêu việt số lượng. Tu Bồ Đề thưa rằng: Bạch Thế Tôn! Như Lai nói thân người cao lớn, tức phi thân lớn, thị danh thân lớn (nghĩa ba câu).",
+        "-Tu Bồ Đề! Bồ Tát cũng như thế. Nếu nói rằng ta phải diệt độ vô lượng chúng sanh thì chẳng thể gọi là Bồ Tát. Tại sao? Tu Bồ Đề! Thật chẳng có pháp gọi là Bồ Tát. Cho nên Phật thuyết tất cả pháp vô ngã, vô nhơn, vô chúng sanh, vô thọ giả. Tu Bồ Đề! Nếu Bồ Tát nói rằng ta phải trang nghiêm cõi Phật thì chẳng thể gọi là Bồ Tát. Tại sao? Vì Như Lai nói trang nghiêm cõi Phật, tức phi trang nghiêm, thị danh trang nghiêm (nghĩa ba câu). Tu Bồ Đề! Nếu Bồ Tát thông đạt pháp vô ngã thì Như Lai nói ấy mới gọi là Chơn Bồ Tát."
+      ],
+      "text_en": [
+        "\"If, O Subhūti, a Bodhisattva were to say: 'I shall create numbers of worlds,' he would say what is untrue. And why? Because, what were spoken of as numbers of worlds, numbers of worlds indeed, O Subhūti, these were spoken of as no-numbers by the Tathāgata, and therefore they are called numbers of worlds. \"A Bodhisattva, O Subhūti, who believes that all things are without self, that all things are without self, he has faith, he is called a noble-minded Bodhisattva by the holy and fully enlightened Tathāgata.\""
+      ]
+    },
+    {
+      "n": 18,
+      "title_vi": "Nhất Thể Đồng Quán",
+      "title_en": "Physical and mental faculties are unobtainable",
+      "text_vi": [
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như Lai có nhục nhãn chăng?",
+        "-Bạch Thế Tôn, đúng thế! Như Lai có nhục nhãn.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như Lai có thiên nhãn chăng?",
+        "-Bạch Thế Tôn, đúng thế! Như Lai có thiên nhãn.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như Lai có huệ nhãn chăng?",
+        "-Bạch Thế Tôn, đúng thế! Như Lai có huệ nhãn.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như Lai có pháp nhãn chăng?",
+        "-Bạch Thế Tôn, đúng thế! Như Lai có pháp nhãn.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như Lai có Phật nhãn chăng?",
+        "-Bạch Thế Tôn, đúng thế! Như Lai có Phật nhãn.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như số cát trong sông Hằng kia, Phật nói là cát chăng?",
+        "-Bạch Thế Tôn, đúng thế! Như Lai nói là cát.",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Như có những sông Hằng nhiều bằng số cát trong một sông Hằng, rồi lại có cõi Phật nhiều bằng số cát trong những sông Hằng ấy, như thế có phải là nhiều chăng?",
+        "-Bạch Thế Tôn, rất nhiều.",
+        "-Phật bảo Tu Bồ Đề: Bao nhiêu thứ tâm niệm của chúng sanh trong cõi Phật ấy, Như Lai đều biết rõ. Tại sao? Như Lai nói các tâm, đều là phi tâm, thị danh là tâm (nghĩa ba câu). Tại sao? Tu Bồ Đề! Tâm quá khứ bất khả đắc, tâm hiện tại bất khả đắc, tâm vị lai bất khả đắc (phá chấp tâm là thật có)."
+      ],
+      "text_en": [
+        "Bhagavat said: \"What do you think, O Subhūti, has the Tathāgata the bodily eye?\" Subhūti said: \"So it is, O Bhagavat, the Tathāgata has the bodily eye.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, has the Tathāgata the heavenly eye?\" Subhūti said: \"So it is, O Bhagavat, the Tathāgata has the heavenly eye.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, has the Tathāgata the eye of wisdom?\" Subhūti said: \"So it is, O Bhagavat, the Tathāgata has the eye of wisdom.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, has the Tathāgata the eye of the Law?\" Subhūti said: \"So it is, O Bhagavat, the Tathāgata has the eye of the Law.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, has the Tathāgata the eye of the Buddha?\" Subhūti said: \"So it is, O Bhagavat, the Tathāgata has the eye of the Buddha.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, as many grains of sand as there are in the great river Gangā — were they preached by the Tathāgata as grains of sand?\" Subhūti said: \"So it is, O Bhagavat, so it is, O Sugata, they were preached as grains of sand by the Tathāgata.\" Bhagavat said: \"What do you think, O Subhūti, if there were as many Gangā rivers as there are grains of sand in the great river Gangā; and, if there were as many worlds as there are grains of sand in these, would these worlds be many?\" Subhūti said: \"So it is, O Bhagavat, so it is, O Sugata, these worlds would be many.\" Bhagavat said: \"As many beings as there are in all those worlds, I know the manifold trains of thought of them all. And why? Because what was preached as the train of thoughts, the train of thoughts indeed, O Subhūti, that was preached by the Tathāgata as no-train of thoughts, and therefore it is called the train of thoughts. And why? Because, O Subhūti, a past thought is not perceived, a future thought is not perceived, and the present thought is not perceived.\""
+      ]
+    },
+    {
+      "n": 19,
+      "title_vi": "Pháp Giới Thông Hóa",
+      "title_en": "No merit is great merit",
+      "text_vi": [
+        "-Tu Bồ Đề! Ý ngươi thế nào? Nếu có người đem thất bửu chất đầy tam thiên đại thiên thế giới dùng để bố thí, người ấy nhờ nhân duyên đó, được phước đức nhiều chăng?",
+        "-Bạch Thế Tôn, đúng thế! Người ấy nhờ nhân duyên đó, được phước đức rất nhiều.",
+        "-Tu Bồ Đề! Nếu phước đức có thật thì Như Lai chẳng nói được phước đức nhiều. Vì phước đức vốn chẳng thật nên Như Lai nói được phước đức nhiều."
+      ],
+      "text_en": [
+        "\"What do you think, O Subhūti, if a son or daughter of a good family were to fill this sphere of a million million worlds with the seven treasures and give it as a gift to the holy and fully enlightened Tathāgatas, would that son or daughter of a good family on the strength of this produce a large stock of merit?\" Subhūti said: \"Yes, a large one, O Bhagavat.\" Bhagavat said: \"So it is, Subhūti, so it is; that son or daughter of a good family would produce on the strength of this a large stock of merit, immeasurable and innumerable. And why? Because what was preached as a stock of merit, a stock of merit indeed, O Subhūti, that was preached as no-stock of merit by the Tathāgata, and therefore it is called a stock of merit. If, O Subhūti, there existed a stock of merit, the Tathāgata would not have preached: 'A stock of merit, a stock of merit indeed!'\""
+      ]
+    },
+    {
+      "n": 20,
+      "title_vi": "Ly Sắc Ly Tướng",
+      "title_en": "Discerning the Buddha by his body",
+      "text_vi": [
+        "-Tu Bồ Đề! Ý ngươi thế nào? Có thể nhờ sắc thân đầy đủ thấy Phật chăng?",
+        "-Bạch Thế Tôn, không. Chẳng nên nhờ sắc thân đầy đủ mà thấy Phật. Tại sao? Như Lai nói sắc thân đầy đủ, tức phi sắc thân đầy đủ, thị danh sắc thân đầy đủ (nghĩa ba câu).",
+        "-Tu Bồ Đề! Ý ngươi thế nào? Có thể nhờ các tướng đầy đủ thấy Như Lai chăng?",
+        "-Bạch Thế Tôn, không. Chẳng nên nhờ các tướng đầy đủ mà thấy Như Lai. Tại sao? Như Lai nói các tướng đầy đủ, tức phi các tướng đầy đủ, thị danh các tướng đầy đủ (nghĩa ba câu)."
+      ],
+      "text_en": [
+        "\"What do you think then, O Subhūti, is a Tathāgata to be seen by the shape of his visible body?\" Subhūti said: \"Not indeed, O Bhagavat, a Tathāgata is not to be seen by the shape of his visible body. And why? Because, what was preached, O Bhagavat, as the shape of the visible body, the shape of the visible body indeed, that was preached by the Tathāgata as no-shape of the visible body, and therefore it is called the shape of the visible body.\"",
+        "Bhagavat said: \"What do you think, O Subhūti, should a Tathāgata be seen by the possession of signs?\" Subhūti said: \"Not indeed, O Bhagavat. And why? Because, what was preached by the Tathāgata as the possession of signs, that was preached as no-possession of signs by the Tathāgata; therefore it is called the possession of signs.\""
+      ]
+    },
+    {
+      "n": 21,
+      "title_vi": "Phi Thuyết Sở Thuyết",
+      "title_en": "No dharma is dharma; non-sentient beings are sentient beings",
+      "text_vi": [
+        "-Tu Bồ Đề! Ngươi chớ nói Như Lai có nghĩ rằng \"Ta phải có thuyết pháp,\" đừng nghĩ vậy. Tại sao? Nếu người nào nói Như Lai có thuyết pháp tức là phỉ báng Phật, chẳng hiểu lời nói của ta. Tu Bồ Đề! Nói thuyết pháp là vô pháp để thuyết, thị danh thuyết pháp (nghĩa ba câu).",
+        "-Bấy giờ, Huệ Mạng Tu Bồ Đề thưa Phật rằng: Bạch Thế Tôn! Những chúng sanh đời vị lai nghe được pháp này sanh lòng tin chăng?",
+        "-Phật bảo: Tu Bồ Đề! Những chúng sanh ấy là phi chúng sanh, phi bất chúng sanh. Tại sao? Tu Bồ Đề! Chúng sanh cho là chúng sanh, Như Lai nói phi chúng sanh, thị danh chúng sanh (nghĩa ba câu)."
+      ],
+      "text_en": [
+        "Bhagavat said: \"What do you think, O Subhūti, does the Tathāgata think in this wise: The Law has been taught by me?\" Subhūti said: \"Not indeed, O Bhagavat, the Tathāgata does not think in this wise: The Law has been taught by me.\" Bhagavat said: \"If any one should say that the Law has been taught by the Tathāgata, he would say what is not true; he would slander me with untruth. And why? Because, O Subhūti, it is said the teaching of the Law, the teaching of the Law indeed. O Subhūti, there is nothing that can be perceived by the name of the teaching of the Law.\"",
+        "After this, the venerable Subhūti spoke thus to the Bhagavat: \"Forsooth, O Bhagavat, will there be any beings in the future who, when they have heard these very things being preached, will frame a true idea?\" Bhagavat said: \"These, O Subhūti, are neither beings nor no-beings. And why? Because, O Subhūti, those who were preached as beings, beings indeed, O Subhūti, they were preached as no-beings by the Tathāgata; therefore they are called beings.\""
+      ]
+    },
+    {
+      "n": 22,
+      "title_vi": "Vô Pháp Khả Đắc",
+      "title_en": "The attainability of peerless perfect enlightenment",
+      "text_vi": [
+        "-Tu Bồ Đề thưa rằng: Bạch Thế Tôn! Phật đắc Vô Thượng Chánh Đẳng Chánh Giác là vô sở đắc chăng?",
+        "-Đúng thế! Đúng thế! Tu Bồ Đề! Ta ở nơi pháp Vô Thượng Chánh Đẳng Chánh Giác, thật chẳng đắc một chút gì cả, thị danh Vô Thượng Chánh Đẳng Chánh Giác (nghĩa ba câu)."
+      ],
+      "text_en": [
+        "\"What do you think, O Subhūti, is there anything which has been known by the Tathāgata in the form of the highest perfect knowledge?\" The venerable Subhūti said: \"Not indeed, O Bhagavat, there is nothing, O Bhagavat, that has been known by the Tathāgata in the form of the highest perfect knowledge.\" Bhagavat said: \"So it is, Subhūti, so it is. Even the smallest thing is not known or perceived there; therefore it is called the highest perfect knowledge.\""
+      ]
+    },
+    {
+      "n": 23,
+      "title_vi": "Tịnh Tâm Hành Thiện",
+      "title_en": "The role of good factors",
+      "text_vi": [
+        "-Lại nữa, Tu Bồ Đề! Pháp ấy bình đẳng, chẳng có cao thấp, gọi là Vô Thượng Chánh Đẳng Chánh Giác. Vì vô ngã, vô nhơn, vô chúng sanh, vô thọ giả mà tu tất cả thiện pháp, thì liền được Vô Thượng Chánh Đẳng Chánh Giác. Tu Bồ Đề! Như Lai nói thiện pháp tức phi thiện pháp, thị danh thiện pháp (nghĩa ba câu)."
+      ],
+      "text_en": [
+        "\"And again, O Subhūti, that Law is the same, there is no allegory in it. Therefore it is called the highest perfect knowledge. And that highest perfect knowledge is self-contained and self-existent, without the idea of a self, and also the ideas of a being, of a living being, and of a person; and it is preached as containing all good things. And why? Because, O Subhūti, what were preached as good things, good things indeed, O Subhūti, they were preached as no-things by the Tathāgata; therefore they are called good things.\""
+      ]
+    },
+    {
+      "n": 24,
+      "title_vi": "Phước Trí Vô Tỷ",
+      "title_en": "Merits of transmitting the sūtra: far greater than those of charity",
+      "text_vi": [
+        "-Tu Bồ Đề! Nếu có người đem thất bửu chất đầy bằng núi Tu Di chúa trong tam thiên đại thiên thế giới dùng để bố thí, với người thọ trì đọc tụng kinh Bát Nhã Ba La Mật này, cho đến chỉ hành theo tứ cú kệ, và giảng giải cho người khác nghe, thì phước đức bố thí so với phước đức thọ trì chẳng bằng một phần trăm, một phần nghìn, muôn ức, cho đến toán số thí dụ cũng chẳng thể sánh bằng."
+      ],
+      "text_en": [
+        "\"And if, O Subhūti, a woman or man, having brought together as many heaps of the seven treasures as there are Sumerus, kings of mountains, in the sphere of a million million worlds, should give them as a gift to the holy and fully enlightened Tathāgatas; and if a son or daughter of a good family, after taking from this Prajñāpāramitā, this treatise of the Law, one Gāthā of four lines only, should fully teach others and explain it, the latter, O Subhūti, would on the strength of this produce a larger stock of merit, immeasurable and innumerable.\""
+      ]
+    },
+    {
+      "n": 25,
+      "title_vi": "Hóa Vô Sở Hóa",
+      "title_en": "No sentient beings for the Tathāgata to save",
+      "text_vi": [
+        "-Tu Bồ Đề! Các ngươi chớ cho Như Lai có nghĩ rằng \"Ta phải độ chúng sanh\". Tu Bồ Đề, đừng nghĩ vậy! Tại sao? Thật chẳng có chúng sanh mà Như Lai độ. Nếu nói Như Lai có độ chúng sanh, thì Như Lai mắc vào bốn tướng ngã, nhơn, chúng sanh, thọ giả. Tu Bồ Đề! Như Lai nói có ngã tức phi có ngã, mà phàm phu chấp là có ngã. Tu Bồ Đề! Như Lai nói phàm phu tức phi phàm phu, thị danh phàm phu (nghĩa ba câu)."
+      ],
+      "text_en": [
+        "\"What do you think, O Subhūti, does a Tathāgata think in this wise: Beings have been delivered by me? You should not think so, O Subhūti. And why? Because there is no being, O Subhūti, that has been delivered by the Tathāgata. If there were a being, O Subhūti, that has been delivered by the Tathāgata, then the Tathāgata would believe in a self, in a being, in a living being, and in a person. And what is called a belief in self, O Subhūti, that is no-belief; it is believed in by worldly people. And what were preached as worldly people, worldly people indeed, O Subhūti, they were preached as no-people by the Tathāgata; therefore they are called worldly people.\""
+      ]
+    },
+    {
+      "n": 26,
+      "title_vi": "Pháp Thân Phi Tướng",
+      "title_en": "Trying to discern the Buddha by his bodily characteristics",
+      "text_vi": [
+        "-Tu Bồ Đề! Ý ngươi thế nào? Có thể dùng ba mươi hai tướng để quán Như Lai chăng?",
+        "-Tu Bồ Đề đáp: Đúng thế! Đúng thế! Có thể dùng ba mươi hai tướng quán Như Lai.",
+        "-Phật bảo Tu Bồ Đề: Nếu dùng ba mươi hai tướng để quán Như Lai thì Chuyển Luân Thánh Vương cũng là Như Lai sao? (Chuyển Luân Thánh Vương cũng có ba mươi hai tướng)",
+        "-Tu Bồ Đề thưa rằng: Bạch Thế Tôn, như con hiểu ý nghĩa lời Phật, thì chẳng nên dùng ba mươi hai tướng để quán Như Lai. Khi ấy, Đức Thế Tôn nói kệ rằng:",
+        "Nhược dĩ sắc kiến ngã,",
+        "Dĩ âm thanh cầu ngã,",
+        "Thị nhơn hành tà đạo,",
+        "Bất năng kiến Như Lai.",
+        "Dịch nghĩa:",
+        "Nếu dùng sắc thấy ta,",
+        "Dùng âm thanh cầu ta.",
+        "Là người hành tà đạo,",
+        "Chẳng thể thấy Như Lai."
+      ],
+      "text_en": [
+        "\"What do you think, O Subhūti, is a Tathāgata to be seen by the possession of signs?\" Subhūti said: \"Not indeed, O Bhagavat, so far as I know the meaning of the preaching of the Bhagavat, a Tathāgata is not to be seen by the possession of signs.\" Bhagavat said: \"Good, good, Subhūti, so it is, Subhūti; so it is, as you say; a Tathāgata is not to be seen by the possession of signs. And why? Because, O Subhūti, if the Tathāgata were to be seen by the possession of signs, a wheel-turning king also would be a Tathāgata; therefore a Tathāgata is not to be seen by the possession of signs.\" The venerable Subhūti spoke thus to the Bhagavat: \"As I understand the meaning of the preaching of the Bhagavat, a Tathāgata is not to be seen by the possession of signs.\" Then the Bhagavat at that moment preached these two Gāthās:",
+        "They who saw me by form, and they who heard me by sound, They engaged in false endeavours, will not see me.",
+        "A Buddha is to be seen from the Law; for the Lords have the Law-body; And the nature of the Law cannot be understood, nor can it be made to be understood."
+      ]
+    },
+    {
+      "n": 27,
+      "title_vi": "Vô Đoạn Vô Diệt",
+      "title_en": "Attainment of enlightenment based on bodily characteristics",
+      "text_vi": [
+        "-Tu Bồ Đề! Nếu ngươi nghĩ rằng \"Như Lai vì chẳng nhờ tướng đầy đủ mới đắc Vô Thượng Chánh Đẳng Chánh Giác\". Tu Bồ Đề, đừng nghĩ như vậy! Nói Như Lai vì chẳng nhờ tướng đầy đủ mới đắc Vô Thượng Chánh Đẳng Chánh Giác là chẳng đúng. Tu Bồ Đề! Nếu ngươi nghĩ như thế thì người phát tâm Vô Thượng Chánh Đẳng Chánh Giác là nói các pháp đoạn diệt sao! Đừng nghĩ vậy. Tại sao? Vì người phát tâm Vô Thượng Chánh Đẳng Chánh Giác, nơi pháp chẳng nói tướng đoạn diệt."
+      ],
+      "text_en": [
+        "\"What do you think then, O Subhūti, has the highest perfect knowledge been known by the Tathāgata through his possession of signs? You should not think so, O Subhūti. And why? Because, O Subhūti, the highest perfect knowledge would not have been known by the Tathāgata through his possession of signs. Nor should any one, O Subhūti, say to you that the destruction or annihilation of any thing is proclaimed by those who have entered on the path of the Bodhisattvas.\""
+      ]
+    },
+    {
+      "n": 28,
+      "title_vi": "Bất Thọ Bất Tham",
+      "title_en": "Bodhisattvas do not appropriate merit",
+      "text_vi": [
+        "-Tu Bồ Đề! Nếu Bồ Tát đem thất bửu chất đầy những thế giới như số cát sông Hằng dùng để bố thí, với Bồ Tát biết tất cả pháp vô ngã, được thành tựu pháp nhẫn (lòng tin vững chắc), thì Bồ Tát này được công đức hơn Bồ Tát kia. Tại sao? Tu Bồ Đề, vì các Bồ Tát này chẳng thọ phước đức.",
+        "-Tu Bồ Đề thưa rằng: Bạch Thế Tôn! Sao nói Bồ Tát chẳng thọ phước đức?",
+        "-Tu Bồ Đề! Vì Bồ Tát làm việc phước đức chẳng sanh khởi lòng tham, cho nên nói chẳng thọ phước đức."
+      ],
+      "text_en": [
+        "\"And, O Subhūti, if a son or a daughter of a good family were to fill as many worlds as there are grains of sand in the river Gangā with the seven treasures and give them as a gift to the holy and fully enlightened Tathāgatas, and if a Bodhisattva, who has acquired the endurance of the uncreated things, were to produce merit on the strength of this, then, O Subhūti, the Bodhisattva, the great Being, would produce on the strength of this a larger stock of merit. And why should he not be supported? Because, O Subhūti, those noble-minded Bodhisattvas do not perceive the idea of merit. And what is said, is not perceived by them.\" The venerable Subhūti said: \"Those, who were spoken of as noble-minded Bodhisattvas — are they not supported, O Bhagavat?\" Bhagavat said: \"They are, O Subhūti; but they are not supported on account of it, and therefore they are called supported.\""
+      ]
+    },
+    {
+      "n": 29,
+      "title_vi": "Oai Nghi Tịch Tịch",
+      "title_en": "The Thus-come One doesn't come or go",
+      "text_vi": [
+        "-Tu Bồ Đề! Nếu có người nói rằng \"Như Lai hoặc đến, hoặc đi, hoặc ngồi, hoặc nằm\" thì người ấy chẳng hiểu được ý nghĩa lời ta nói. Tại sao? Vì Như Lai chẳng từ đâu đến, cũng chẳng đi về đâu, nên gọi là Như Lai."
+      ],
+      "text_en": [
+        "\"And if any one were to say, O Subhūti, that the Tathāgata goes or comes, stands, sits, or lies down, he does not understand the meaning of my preaching. And why? Because he who is called a Tathāgata has not gone anywhere, nor come from anywhere; therefore he is called the Tathāgata, the holy, the fully enlightened.\""
+      ]
+    },
+    {
+      "n": 30,
+      "title_vi": "Nhất Hợp Tướng Lý",
+      "title_en": "The status of composite things",
+      "text_vi": [
+        "-Tu Bồ Đề! Nếu có thiện nam tín nữ, đem cõi tam thiên đại thiên thế giới nghiền nát ra thành vi trần, ý ngươi thế nào? Những vi trần chúng có phải nhiều chăng?",
+        "-Tu Bồ Đề thưa rằng: Bạch Thế Tôn, rất nhiều. Tại sao? Nếu những vi trần chúng là thật có thì Phật chẳng nói là vi trần chúng. Tại sao? Vì Phật nói vi trần chúng, tức phi vi trần chúng, thị danh vi trần chúng (nghĩa ba câu). Bạch Thế Tôn! Như Lai nói tam thiên đại thiên thế giới, tức phi thế giới, thị danh thế giới. Tại sao? Nếu thế giới thật có, tức là nhất hợp tướng. Như Lai nói nhất hợp tướng, tức phi nhất hợp tướng, thị danh nhất hợp tướng (nghĩa ba câu)."
+      ],
+      "text_en": [
+        "\"And again, O Subhūti, if a son or daughter of a good family were to take as many spheres of worlds as there are grains of earth-dust in this sphere of a million million worlds, and reduce them to such fine dust as can be made with immeasurable strength, like what is called a mass of the smallest atoms, what do you think, O Subhūti, would that be a large heap of the smallest atoms?\" Subhūti said: \"So it is, O Bhagavat, so it is, O Sugata, that would be a large heap of the smallest atoms. And why? Because, O Bhagavat, if this were a large heap of the smallest atoms, the Bhagavat would not call it a large heap of the smallest atoms. And what was preached as a large heap of the smallest atoms by the Tathāgata, that was preached as no-heap of the smallest atoms by the Tathāgata; therefore it is called a large heap of the smallest atoms. \"And what was preached as the sphere of a million million worlds by the Tathāgata, that was preached as no-sphere of worlds by the Tathāgata; therefore it is called the sphere of a million million worlds. And why? Because, O Subhūti, if there existed a sphere of worlds, there would exist a belief in matter; and what was preached as a belief in matter by the Tathāgata, that was preached by the Tathāgata as no-belief; therefore it is called a belief in matter.\"",
+        "Bhagavat said: \"And matter itself, O Subhūti, is incomprehensible and inexpressible. It is not a thing, and yet it is not a no-thing; and this was preached by the Tathāgata with a hidden meaning; for what were preached as the worldly and the not-worldly people indeed, they were preached by the Tathāgata as neither worldly nor not-worldly; therefore they are called worldly and not-worldly people.\""
+      ]
+    },
+    {
+      "n": 31,
+      "title_vi": "Tri Kiến Bất Sanh",
+      "title_en": "Wrapping up the four views",
+      "text_vi": [
+        "-Tu Bồ Đề! Nếu có người nói Phật thuyết ngã kiến, nhơn kiến, chúng sanh kiến, thọ giả kiến là thật, Tu Bồ Đề! Ý ngươi thế nào? Người ấy có hiểu được ý nghĩa lời ta nói chăng?",
+        "-Bạch Thế Tôn, không! Người ấy chẳng hiểu ý nghĩa của Như Lai nói. Tại sao? Như Lai nói ngã kiến, nhơn kiến, chúng sanh kiến, thọ giả kiến, tức phi ngã kiến, nhơn kiến, chúng sanh kiến, thọ giả kiến, thị danh ngã kiến, nhơn kiến, chúng sanh kiến, thọ giả kiến (nghĩa ba câu).",
+        "-Tu Bồ Đề! Người phát tâm Vô Thượng Chánh Đẳng Chánh Giác, đối với tất cả pháp nên tri như thế, kiến như thế, tín giải như thế, chẳng sanh pháp tướng. Tu Bồ Đề! Như Lai nói pháp tướng, tức phi pháp tướng, thị danh pháp tướng (nghĩa ba câu)."
+      ],
+      "text_en": [
+        "\"What do you think, O Subhūti, should a Tathāgata be seen through the idea of a self?\" He said: \"Not indeed, O Bhagavat; a Tathāgata should not be seen through the idea of a self. And why? Because, O Bhagavat, what was preached by the Tathāgata as a belief in self, that was preached by the Tathāgata as no-belief; therefore it is called belief in self.\"",
+        "Bhagavat said: \"Thus then, O Subhūti, are all things to be perceived, to be looked upon, and to be believed by one who has entered on the path of the Bodhisattvas. And in this wise are they to be perceived, to be looked upon, and to be believed, that a man should believe neither in the idea of a thing nor in the idea of a no-thing. And why? Because, by saying: The idea of a thing, the idea of a thing indeed, it has been preached by the Tathāgata as no-idea of a thing.\""
+      ]
+    },
+    {
+      "n": 32,
+      "title_vi": "Ứng Hóa Phi Chơn",
+      "title_en": "Conclusion",
+      "text_vi": [
+        "-Tu Bồ Đề! Nếu có người đem thất bửu chất đầy vô lượng A Tăng Kỳ thế giới dùng để bố thí, với thiện nam tín nữ phát tâm Bồ Đề thọ trì đọc tụng Kinh này, cho đến chỉ hành theo tứ cú kệ, và giảng giải cho người khác nghe, thì phước đức hơn người kia. Vậy phải giảng giải như thế nào? Nên giảng giải như thế này: Như như bất động, chẳng nên chấp nơi tướng. Tại sao?",
+        "Nhất thiết hữu vi pháp,",
+        "Như mộng, huyễn, bào, ảnh,",
+        "Như lộ diệc như điển,",
+        "Ưng tác như thị quán.",
+        "Dịch nghĩa:",
+        "Tất cả pháp hữu vi,",
+        "Như mộng, huyễn, bọt, bóng,",
+        "Như sương mù, điện chớp,",
+        "Nên quán theo như thế.",
+        "Phật thuyết Kinh này xong, trưởng lão Tu Bồ Đề với các Tỳ Kheo, Tỳ Kheo Ni, Ưu Bà Tắc, Ưu Bà Di và tất cả thế gian, trời, người, a tu la, nghe lời Phật thuyết, đều rất hoan hỷ, tín thọ phụng hành."
+      ],
+      "text_en": [
+        "\"And, O Subhūti, if a noble-minded Bodhisattva were to fill immeasurable and innumerable spheres of worlds with the seven treasures, and give them as a gift to holy and fully enlightened Tathāgatas; and if a son or a daughter of a good family, after taking from this treatise of the Law, this Prajñāpāramitā, one Gāthā of four lines only, should learn it, repeat it, consider it, understand it, and fully explain it to others, the latter would on the strength of this produce a larger stock of merit, immeasurable and innumerable. And how should he explain it? As in the sky:",
+        "Stars, darkness, a lamp, a phantom, dew, a bubble, A dream, a flash of lightning, and a cloud — thus we should look upon the world.",
+        "Thus he should explain; therefore it is said: He should explain.\"",
+        "Thus spoke the Bhagavat enraptured. The elder Subhūti, and the friars, nuns, the faithful laymen and women, and the Bodhisattvas also, and the whole world of gods, men, evil spirits and fairies, praised the preaching of the Bhagavat.",
+        "Thus is finished the Diamond-Cutter, the blessed Prajñāpāramitā."
+      ]
+    }
+  ],
+  "note": "VI text from the Duy Luc PDF (tosuthien.info): 32 pham verified against the PDF's own Muc Luc and body headings. The PDF also contains the translator's \"Loi Dich Gia\" (kept here as preface_vi) and, after the sutra text of some chapters, the translator's \"Luoc Giai\" commentary (10 chapters: 3, 5, 7, 10, 14, 18, 26, 27, 29, 32) and \"Ghi Chu\" notes (3 chapters: 8, 17, 21) - commentary EXCLUDED from text_vi; only the kinh van is kept. Parenthetical notes inside the sutra text (e.g. \"(nghia ba cau)\", \"(Tu Bo De la tieng Phan, nghia Han la Thien Hien.)\", \"(Chu dai o day la sieu viet so luong)\") are part of Duy Luc's published translation and are kept verbatim. The two famous lines appear in Duy Luc's modern-Vietnamese paraphrase, not in the classical Sino-Vietnamese wording: ch.5 \"Pham tat ca tuong deu la hu vong\" (classical: \"Pham so huu tuong, giai thi hu vong\") and ch.10 \"ung vo so tru ma sanh ky tam\" (classical: \"Ung vo so tru nhi sanh ky tam\") - verified against the maynghekinhphat.com article, which quotes the classical wordings. Chapter 26 and 32 contain a 4-line gatha in Chinese followed by \"Dich nghia:\" and its 4-line Vietnamese rendering; each verse line is kept as its own paragraph. EN text is Max Muller 1894 (Sanskrit source), 32 sections I-XXXII; the opening \"Adoration to the blessed Arya-Prajnaparamita\" is prepended to ch.1 and the closing \"Thus is finished the Diamond-Cutter, the blessed Prajnaparamita.\" closes ch.32. text_vi and text_en are each in their source's own paragraphing (dialogue turns in VI; Max Muller's longer <p> blocks in EN) and are NOT index-aligned paragraph-by-paragraph."
+}
