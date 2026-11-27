@@ -1,0 +1,1771 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Kinh Phật</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f1e7;
+        --surface: #fffdf7;
+        --surface-2: #efe7d6;
+        --ink: #2b2118;
+        --muted: #75664e;
+        --faint: #9a8a70;
+        --accent: #8c4a12;
+        --accent-strong: #6f3708;
+        --accent-soft: #f3e3c8;
+        --gold: #b98a2e;
+        --line: #ddd0b8;
+        --ok: #2e6b34;
+        --bad: #a02c22;
+        --hl: #ffe9a8;
+        --hl-ink: #2b2118;
+        --shadow: 0 1px 3px rgba(80, 55, 15, .12);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #16120d;
+          --surface: #211a13;
+          --surface-2: #2b2115;
+          --ink: #ece1cd;
+          --muted: #b3a184;
+          --faint: #87765c;
+          --accent: #d99a45;
+          --accent-strong: #eeb264;
+          --accent-soft: #3a2a12;
+          --gold: #c99b45;
+          --line: #42351f;
+          --ok: #7fc488;
+          --bad: #e88a7d;
+          --hl: #6b5510;
+          --hl-ink: #ffeec2;
+          --shadow: 0 1px 3px rgba(0, 0, 0, .5);
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        height: 100dvh;
+        overflow: hidden;
+        overflow-x: hidden;
+        overscroll-behavior: none;
+        font-family: "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 15px;
+        line-height: 1.45;
+        background: var(--bg);
+        color: var(--ink);
+        -webkit-tap-highlight-color: transparent;
+      }
+      button, select { font: inherit; color: inherit; }
+      button { cursor: pointer; }
+      button, [role="button"], select, summary { min-height: 2rem; }
+
+      #app {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        padding-top: env(safe-area-inset-top);
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
+      }
+
+      /* ---------- Topbar ---------- */
+      #topbar {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 12px 8px;
+        border-bottom: 1px solid var(--line);
+        background: var(--surface);
+      }
+      #appTitle {
+        flex: 1 1 auto;
+        min-width: 0;
+        margin: 2px 0 0;
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 19px;
+        font-weight: 700;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+      }
+      .lang-cluster {
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+      }
+      .lang-name { font-size: 13px; color: var(--muted); font-weight: 600; }
+      .icon-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: var(--surface-2);
+        font-size: 17px;
+        line-height: 1;
+      }
+      .icon-btn:active { background: var(--accent-soft); }
+
+      /* ---------- Tabs ---------- */
+      #tabs {
+        display: flex;
+        gap: 4px;
+        padding: 8px 12px;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+      }
+      .tab-btn {
+        flex: 1 1 0;
+        min-height: 40px;
+        padding: 6px 4px;
+        border: 1px solid transparent;
+        border-radius: 10px;
+        background: transparent;
+        font-weight: 600;
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .tab-btn[aria-selected="true"] {
+        background: var(--accent-soft);
+        color: var(--accent-strong);
+        border-color: var(--line);
+      }
+
+      /* ---------- Main scroll area ---------- */
+      #view {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-y: auto;
+        overflow-x: hidden;
+        overscroll-behavior: contain;
+        padding: 12px 12px calc(16px + env(safe-area-inset-bottom));
+        -webkit-overflow-scrolling: touch;
+      }
+      .view-head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 2px 0 10px;
+      }
+      .view-head h2 {
+        flex: 1 1 auto;
+        min-width: 0;
+        margin: 0;
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 18px;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+      }
+      .back-btn {
+        flex: 0 0 auto;
+        min-height: 36px;
+        padding: 5px 12px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        font-weight: 600;
+      }
+      .sub-note { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
+      .empty-note { color: var(--muted); text-align: center; padding: 28px 12px; }
+
+      /* ---------- Sutra cards ---------- */
+      .sutra-list { display: flex; flex-direction: column; gap: 8px; }
+      .sutra-card {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 12px 14px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--surface);
+        box-shadow: var(--shadow);
+      }
+      .sutra-card:active { background: var(--accent-soft); }
+      .sutra-card .s-name {
+        display: block;
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 17px;
+        font-weight: 700;
+        line-height: 1.3;
+      }
+      .sutra-card .s-meta { display: block; margin-top: 3px; font-size: 13px; color: var(--muted); }
+      .sutra-card .s-langs { display: block; margin-top: 3px; font-size: 12px; color: var(--faint); }
+
+      /* ---------- Chapter grid (frame-spec measurements) ---------- */
+      .chapter-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+        gap: 5px;
+      }
+      .chapter-grid button {
+        padding: 5px 4px;
+        min-height: 1.95rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        font-size: 13px;
+        line-height: 1.25;
+        text-align: center;
+        overflow-wrap: anywhere;
+      }
+      .chapter-grid button:active { background: var(--accent-soft); }
+      .chapter-grid button .fav-dot { color: var(--accent); }
+
+      /* ---------- Favorites ---------- */
+      .fav-group { margin-bottom: 14px; }
+      .fav-group h3 {
+        margin: 0 0 6px;
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 15px;
+        color: var(--accent-strong);
+      }
+
+      /* ---------- Reader ---------- */
+      #reader {
+        position: fixed;
+        inset: 0;
+        z-index: 40;
+        display: none;
+        flex-direction: column;
+        background: var(--bg);
+        padding-top: env(safe-area-inset-top);
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
+      }
+      #reader.open { display: flex; }
+      .reader-bar {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 10px;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+      }
+      .reader-bar .r-title {
+        flex: 1 1 auto;
+        min-width: 0;
+        font-family: "Noto Serif", Georgia, serif;
+        font-weight: 700;
+        font-size: 15px;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+      }
+      .reader-bar .icon-btn.faved { color: #c22f4e; border-color: #c22f4e; }
+      .listen-bar {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: wrap;
+        padding: 8px 10px;
+        background: var(--surface-2);
+        border-bottom: 1px solid var(--line);
+      }
+      .listen-btn {
+        min-height: 38px;
+        padding: 6px 16px;
+        border: none;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff8ec;
+        font-weight: 700;
+      }
+      @media (prefers-color-scheme: dark) { .listen-btn { color: #1d1405; } }
+      .listen-btn:active { background: var(--accent-strong); }
+      .listen-bar label { font-size: 12px; color: var(--muted); font-weight: 600; }
+      .listen-bar select {
+        min-height: 36px;
+        padding: 4px 6px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        font-size: 13px;
+      }
+      #sleepFace {
+        display: none;
+        min-height: 36px;
+        padding: 4px 10px;
+        border: 1px solid var(--accent);
+        border-radius: 8px;
+        background: var(--accent-soft);
+        color: var(--accent-strong);
+        font-weight: 700;
+        font-size: 13px;
+        font-variant-numeric: tabular-nums;
+      }
+      .reader-body {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-y: auto;
+        overflow-x: hidden;
+        overscroll-behavior: contain;
+        padding: 16px 16px 8px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .reader-body .sutra-name {
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 14px;
+        color: var(--muted);
+        margin: 0 0 2px;
+      }
+      .reader-body h2 {
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 20px;
+        line-height: 1.35;
+        margin: 0 0 4px;
+        overflow-wrap: anywhere;
+      }
+      .reader-body .ch-note { color: var(--muted); font-size: 13px; font-style: italic; margin: 0 0 12px; }
+      .lang-fallback {
+        color: var(--faint);
+        font-size: 12.5px;
+        margin: 0 0 12px;
+      }
+      .scripture {
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 17px;
+        line-height: 1.75;
+      }
+      .scripture p { margin: 0 0 1em; overflow-wrap: anywhere; }
+      .scripture p.verse { margin-bottom: .8em; }
+      .scripture .vnum {
+        display: inline-block;
+        min-width: 1.6em;
+        margin-right: .35em;
+        font-family: "Noto Sans", sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--gold);
+        vertical-align: .35em;
+      }
+      .scripture .w.on {
+        background: var(--hl);
+        color: var(--hl-ink);
+        border-radius: 3px;
+        box-shadow: 0 0 0 1px var(--hl);
+      }
+      .reader-nav {
+        display: flex;
+        gap: 8px;
+        padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+        background: var(--surface);
+        border-top: 1px solid var(--line);
+      }
+      .reader-nav button {
+        flex: 1 1 0;
+        min-height: 44px;
+        padding: 8px 6px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface-2);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .reader-nav button:disabled { opacity: .4; }
+
+      /* ---------- Quiz ---------- */
+      .quiz-cat-list { display: flex; flex-direction: column; gap: 8px; }
+      .quiz-cat {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--surface);
+        box-shadow: var(--shadow);
+      }
+      .quiz-cat .q-main {
+        flex: 1 1 auto;
+        min-width: 0;
+        text-align: left;
+        background: none;
+        border: none;
+        padding: 0;
+      }
+      .quiz-cat .q-enter {
+        flex: 0 0 auto;
+        min-height: 38px;
+        padding: 6px 16px;
+        border: none;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff8ec;
+        font-weight: 700;
+      }
+      @media (prefers-color-scheme: dark) { .quiz-cat .q-enter { color: #1d1405; } }
+      .quiz-cat .q-enter:active { background: var(--accent-strong); }
+      .quiz-cat .q-name { display: block; font-family: "Noto Serif", Georgia, serif; font-size: 16px; font-weight: 700; }
+      .quiz-cat .q-meta { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); }
+
+      /* ---------- Lookup search ---------- */
+      .search-wrap { margin-bottom: 10px; }
+      .search-input {
+        width: 100%;
+        min-height: 44px;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface);
+        color: var(--ink);
+        font: inherit;
+      }
+      .ch-hit {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 10px 14px;
+        margin-bottom: 8px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--surface);
+        box-shadow: var(--shadow);
+      }
+      .ch-hit:active { background: var(--accent-soft); }
+      .ch-hit .h-sutra { display: block; font-size: 12px; color: var(--faint); }
+      .ch-hit .h-ch { display: block; font-family: "Noto Serif", Georgia, serif; font-size: 15px; font-weight: 600; margin-top: 1px; }
+      .quiz-top {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+        font-size: 13px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .quiz-top .timer {
+        margin-left: auto;
+        font-variant-numeric: tabular-nums;
+        font-size: 15px;
+        color: var(--accent-strong);
+      }
+      .quiz-top .timer.low { color: var(--bad); }
+      .timer-track { height: 5px; border-radius: 3px; background: var(--surface-2); overflow: hidden; margin-bottom: 12px; }
+      .timer-fill { height: 100%; background: var(--gold); width: 100%; transition: width 1s linear; }
+      .timer-fill.low { background: var(--bad); }
+      .quiz-q {
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 16.5px;
+        line-height: 1.6;
+        margin: 0 0 6px;
+      }
+      .quiz-quote {
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 16px;
+        line-height: 1.7;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 12px 14px;
+        margin: 0 0 14px;
+        overflow-wrap: anywhere;
+      }
+      .quiz-quote .blank {
+        display: inline-block;
+        min-width: 4.5em;
+        border-bottom: 2px solid var(--accent);
+        text-align: center;
+        font-weight: 700;
+        color: var(--accent-strong);
+      }
+      .quiz-opts { display: flex; flex-direction: column; gap: 8px; }
+      .quiz-opt {
+        display: block;
+        width: 100%;
+        text-align: left;
+        min-height: 46px;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface);
+        font-size: 15px;
+        line-height: 1.4;
+      }
+      .quiz-opt .opt-letter { font-weight: 700; color: var(--gold); margin-right: 8px; }
+      .quiz-opt.correct { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--surface)); }
+      .quiz-opt.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 10%, var(--surface)); }
+      .quiz-opt:disabled { cursor: default; }
+      .quiz-explain {
+        margin-top: 14px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface-2);
+        padding: 12px 14px;
+        font-size: 14px;
+      }
+      .quiz-explain .verdict { font-weight: 700; margin: 0 0 4px; }
+      .quiz-explain .verdict.ok { color: var(--ok); }
+      .quiz-explain .verdict.bad { color: var(--bad); }
+      .quiz-explain p { margin: 0 0 8px; }
+      .link-btn {
+        min-height: 36px;
+        padding: 5px 12px;
+        border: 1px solid var(--accent);
+        border-radius: 8px;
+        background: var(--surface);
+        color: var(--accent-strong);
+        font-weight: 600;
+      }
+      .quiz-nav { display: flex; gap: 8px; margin-top: 16px; }
+      .quiz-nav button {
+        flex: 1 1 0;
+        min-height: 44px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface);
+        font-weight: 600;
+      }
+      .quiz-nav button.primary { background: var(--accent); border-color: var(--accent); color: #fff8ec; }
+      @media (prefers-color-scheme: dark) { .quiz-nav button.primary { color: #1d1405; } }
+      .quiz-nav button:disabled { opacity: .4; }
+      .result-score {
+        text-align: center;
+        font-family: "Noto Serif", Georgia, serif;
+        font-size: 22px;
+        font-weight: 700;
+        margin: 10px 0 2px;
+      }
+      .result-sub { text-align: center; color: var(--muted); margin: 0 0 16px; font-size: 14px; }
+      .wrong-item {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface);
+        padding: 10px 12px;
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+      .wrong-item .w-q { font-family: "Noto Serif", Georgia, serif; margin: 0 0 4px; }
+      .wrong-item p { margin: 0 0 4px; }
+      .wrong-item .yours { color: var(--bad); }
+      .wrong-item .right { color: var(--ok); font-weight: 600; }
+
+      /* ---------- Settings / About ---------- */
+      .setting-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .setting-row .s-label { flex: 1 1 auto; font-weight: 600; }
+      .setting-row select {
+        min-height: 38px;
+        padding: 4px 8px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+      }
+      details.about { margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+      details.about summary {
+        padding: 12px 14px;
+        font-family: "Noto Serif", Georgia, serif;
+        font-weight: 700;
+        font-size: 16px;
+        cursor: pointer;
+        list-style-position: inside;
+      }
+      .about-body { padding: 0 14px 14px; font-size: 13.5px; }
+      .about-item { border-top: 1px solid var(--line); padding: 10px 0; }
+      .about-item h4 { margin: 0 0 4px; font-family: "Noto Serif", Georgia, serif; font-size: 15px; }
+      .about-item p { margin: 0 0 4px; color: var(--ink); overflow-wrap: anywhere; }
+      .about-item .a-label { color: var(--muted); font-weight: 600; }
+      .about-item a { color: var(--accent-strong); overflow-wrap: anywhere; }
+
+      /* ---------- Language modal ---------- */
+      #langModal {
+        position: fixed;
+        inset: 0;
+        z-index: 60;
+        display: none;
+        align-items: flex-end;
+        justify-content: center;
+        background: rgba(20, 12, 4, .45);
+        padding: 0 0 env(safe-area-inset-bottom);
+      }
+      #langModal.open { display: flex; }
+      .lang-sheet {
+        width: 100%;
+        max-width: 520px;
+        background: var(--surface);
+        border-radius: 16px 16px 0 0;
+        padding: 16px 16px 20px;
+      }
+      .lang-sheet h3 { margin: 0 0 10px; font-family: "Noto Serif", Georgia, serif; font-size: 17px; }
+      .lang-opt {
+        display: block;
+        width: 100%;
+        text-align: left;
+        min-height: 48px;
+        padding: 10px 12px;
+        margin-bottom: 6px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--surface-2);
+        font-weight: 600;
+      }
+      .lang-opt[aria-checked="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-strong); }
+      .lang-opt .l-sub { display: block; font-weight: 400; font-size: 12.5px; color: var(--muted); }
+
+      .loading { text-align: center; color: var(--muted); padding: 30px 0; }
+      .err-note { color: var(--bad); text-align: center; padding: 20px 0; }
+
+      @media (min-width: 720px) {
+        #view { padding-left: max(12px, calc((100% - 860px) / 2)); padding-right: max(12px, calc((100% - 860px) / 2)); }
+        .reader-body { padding-left: max(16px, calc((100% - 760px) / 2)); padding-right: max(16px, calc((100% - 760px) / 2)); }
+        .sutra-list, .quiz-cat-list { display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <header id="topbar">
+        <h1 id="appTitle">Kinh Phật: Nghe, Đọc &amp; Trắc nghiệm</h1>
+        <div class="lang-cluster">
+          <span class="lang-name" id="langName">Tiếng Việt</span>
+          <button class="icon-btn" id="globeBtn" type="button" aria-label="Cài đặt / Settings">🌐</button>
+        </div>
+      </header>
+      <nav id="tabs" role="tablist" aria-label="Tabs">
+        <button class="tab-btn" id="tab-lookup" type="button" role="tab" aria-selected="true">Tra cứu</button>
+        <button class="tab-btn" id="tab-quiz" type="button" role="tab" aria-selected="false">Trắc nghiệm</button>
+        <button class="tab-btn" id="tab-fav" type="button" role="tab" aria-selected="false">♥ Yêu thích</button>
+      </nav>
+      <main id="view" tabindex="-1"></main>
+    </div>
+
+    <section id="reader" aria-label="Reader">
+      <div class="reader-bar">
+        <button class="icon-btn" id="readerBack" type="button" aria-label="Back">←</button>
+        <div class="r-title" id="readerTitle"></div>
+        <button class="icon-btn" id="readerFav" type="button" aria-label="Favorite">♡</button>
+        <button class="icon-btn" id="readerGlobe" type="button" aria-label="Language">🌐</button>
+      </div>
+      <div class="listen-bar">
+        <button class="listen-btn" id="listenBtn" type="button">▶ Nghe</button>
+        <label id="speedLabel" for="speedSel">Tốc độ</label>
+        <select id="speedSel">
+          <option value="0.75">0.75×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.25">1.25×</option>
+          <option value="1.5">1.5×</option>
+          <option value="1.75">1.75×</option>
+          <option value="2">2×</option>
+        </select>
+        <label id="sleepLabel" for="sleepSel">Hẹn giờ</label>
+        <select id="sleepSel">
+          <option value="0" id="sleepOffOpt">Tắt</option>
+          <option value="15">15</option>
+          <option value="20">20</option>
+          <option value="30">30</option>
+          <option value="45">45</option>
+          <option value="60">60</option>
+          <option value="90">90</option>
+        </select>
+        <button id="sleepFace" type="button"></button>
+      </div>
+      <div class="reader-body" id="readerBody"></div>
+      <div class="reader-nav">
+        <button id="prevChBtn" type="button">← Chương trước</button>
+        <button id="nextChBtn" type="button">Chương sau →</button>
+      </div>
+    </section>
+
+    <div id="langModal" role="dialog" aria-modal="true" aria-label="Language">
+      <div class="lang-sheet">
+        <h3 id="langSheetTitle">Ngôn ngữ</h3>
+        <div id="langOpts"></div>
+      </div>
+    </div>
+
+    <script>
+      "use strict";
+      /* ================= Data catalogue (verified in research report, 2026-11-28) ================= */
+      var SUTRAS = [
+        { id: "phap-cu", file: "kinh-phap-cu.json", vi: "Kinh Pháp Cú", en: "Dhammapada", unitVi: "phẩm", unitEn: "chapters", chapters: 26, extraVi: "423 kệ", extraEn: "423 verses", translatorVi: "HT Thích Minh Châu", translatorEn: "Ven. Thích Minh Châu (Vietnamese); Bhikkhu Sujato (English)", langs: ["vi", "en", "pli"] },
+        { id: "tam-kinh", file: "kinh-tam-kinh.json", vi: "Bát Nhã Tâm Kinh", en: "Heart Sutra", unitVi: "phần", unitEn: "parts", chapters: 2, extraVi: "", extraEn: "", translatorVi: "HT Thích Trí Thủ", translatorEn: "Ven. Thích Trí Thủ (Vietnamese); Master Hsuan-Hua (English)", langs: ["vi", "en"] },
+        { id: "kim-cang", file: "kinh-kim-cang.json", vi: "Kinh Kim Cang", en: "Diamond Sutra", unitVi: "phẩm", unitEn: "chapters", chapters: 32, extraVi: "", extraEn: "", translatorVi: "Tỳ kheo Thích Duy Lực", translatorEn: "Bhikkhu Thích Duy Lực (Vietnamese); F. Max Müller (English)", langs: ["vi", "en"] },
+        { id: "a-di-da", file: "kinh-a-di-da.json", vi: "Kinh A Di Đà", en: "Amitabha Sutra", unitVi: "chương", unitEn: "chapters", chapters: 7, extraVi: "", extraEn: "", translatorVi: "HT Thích Trí Tịnh", translatorEn: "Ven. Thích Trí Tịnh (Vietnamese); F. Max Müller (English)", langs: ["vi", "en"] },
+        { id: "vu-lan", file: "kinh-vu-lan.json", vi: "Kinh Vu Lan Bồn", en: "Ullambana Sutra", unitVi: "chương", unitEn: "chapter", chapters: 1, extraVi: "", extraEn: "", translatorVi: "HT Thích Trí Tịnh", translatorEn: "Ven. Thích Trí Tịnh (Vietnamese); BTTS (English)", langs: ["vi", "en"] },
+        { id: "dia-tang", file: "kinh-dia-tang.json", vi: "Kinh Địa Tạng", en: "Ksitigarbha Sutra", unitVi: "phẩm", unitEn: "chapters", chapters: 13, extraVi: "", extraEn: "", translatorVi: "HT Thích Trí Tịnh", translatorEn: "Ven. Thích Trí Tịnh (Vietnamese); BTTS (English)", langs: ["vi", "en"] },
+        { id: "phap-hoa", file: "kinh-phap-hoa.json", vi: "Kinh Diệu Pháp Liên Hoa", en: "Lotus Sutra", unitVi: "phẩm", unitEn: "chapters", chapters: 28, extraVi: "", extraEn: "", translatorVi: "Tỳ-kheo Thích Trí Tịnh", translatorEn: "Bhikkhu Thích Trí Tịnh (Vietnamese only)", langs: ["vi"] },
+        { id: "lang-nghiem", file: "kinh-lang-nghiem.json", vi: "Kinh Đại Phật Đảnh Thủ Lăng Nghiêm", en: "Shurangama Sutra", unitVi: "quyển", unitEn: "volumes", chapters: 10, extraVi: "", extraEn: "", translatorVi: "Cư sĩ Hạnh Cơ", translatorEn: "Layman Hạnh Cơ (Vietnamese only)", langs: ["vi"] }
+      ];
+      var SUTRA_BY_ID = {};
+      SUTRAS.forEach(function (s) { SUTRA_BY_ID[s.id] = s; });
+
+      /* ================= i18n ================= */
+      var STR = {
+        vi: {
+          appTitle: "Kinh Phật: Nghe, Đọc & Trắc nghiệm",
+          tabLookup: "Tra cứu", tabQuiz: "Trắc nghiệm", tabFav: "♥ Yêu thích",
+          langName: "Tiếng Việt", langSheet: "Ngôn ngữ",
+          chaptersWord: "chương", settings: "Cài đặt",
+          enterQuiz: "Vào thi",
+          searchPh: "Tìm theo tên kinh, tên chương…",
+          noResults: "Không tìm thấy kinh hay chương nào khớp.",
+          quizPerRun: "Số câu mỗi lượt trắc nghiệm",
+          about: "Giới thiệu & ghi công",
+          listen: "▶ Nghe", stop: "■ Dừng", speed: "Tốc độ", sleep: "Hẹn giờ", sleepOff: "Tắt",
+          prevCh: "← Chương trước", nextCh: "Chương sau →",
+          prevQ: "← Câu trước", nextQ: "Câu sau →", finish: "Kết thúc",
+          favEmpty: "Chưa có chương nào được đánh dấu yêu thích. Mở một chương và bấm ♡ để lưu vào đây.",
+          favTitle: "Chương yêu thích",
+          fallbackNote: function (langLabel) { return "Chưa có bản " + langLabel + ", đang hiện bản Việt."; },
+          noVoice: "Thiết bị chưa có giọng đọc cho ngôn ngữ này.",
+          translator: "Dịch giả", source: "Nguồn", license: "Giấy phép",
+          preface: "Lời Dịch Giả",
+          questionOf: function (a, b) { return "Câu " + a + "/" + b; },
+          timeLeft: "còn",
+          qWhichChapter: "Đoạn kinh sau trích từ chương nào?",
+          qWhichChapterPham: "Kệ sau thuộc phẩm nào?",
+          qFillBlank: "Điền từ còn thiếu trong đoạn kinh sau:",
+          qWhichSutra: "Đoạn kinh sau trích từ kinh nào?",
+          correct: "Đúng rồi!", wrong: "Chưa đúng.", timeout: "Hết giờ!",
+          correctAnswer: "Đáp án đúng:",
+          explainChapter: function (sutra, ch) { return "Đoạn này nằm trong " + ch + " — " + sutra + "."; },
+          explainSutra: function (sutra, ch) { return "Đoạn này trích từ " + sutra + " (" + ch + ")."; },
+          explainFill: function (sutra, ch) { return "Nguyên văn nằm trong " + ch + " — " + sutra + "."; },
+          viewSource: "Xem câu gốc",
+          yourScore: function (a, b) { return "Điểm: " + a + "/" + b; },
+          bestScore: function (a, b) { return "Điểm cao nhất của mục này: " + a + "/" + b; },
+          wrongList: "Các câu trả lời sai",
+          noWrong: "Tuyệt vời — không sai câu nào!",
+          yourAnswer: "Bạn chọn:",
+          noAnswer: "(không trả lời)",
+          playAgain: "Làm lại", backToCats: "← Danh mục",
+          loading: "Đang tải…",
+          loadError: "Không tải được dữ liệu. Kiểm tra kết nối rồi thử lại.",
+          retry: "Thử lại",
+          quizCats: [
+            { id: "phap-cu", name: "Kinh Pháp Cú", meta: "Nhận diện kệ thuộc phẩm nào, điền từ còn thiếu" },
+            { id: "kinh-ngan", name: "Kinh ngắn", meta: "Tâm Kinh · Kim Cang · A Di Đà · Vu Lan" },
+            { id: "dia-tang", name: "Kinh Địa Tạng", meta: "13 phẩm" },
+            { id: "phap-hoa", name: "Kinh Pháp Hoa", meta: "28 phẩm" },
+            { id: "lang-nghiem", name: "Kinh Lăng Nghiêm", meta: "10 quyển" },
+            { id: "tong-hop", name: "Trắc nghiệm tổng hợp", meta: "Trộn cả 8 kinh" }
+          ]
+        },
+        en: {
+          appTitle: "Buddhist Sutras: Listen, Read & Quiz",
+          tabLookup: "Browse", tabQuiz: "Quiz", tabFav: "♥ Favorites",
+          langName: "English", langSheet: "Language",
+          chaptersWord: "chapters", settings: "Settings",
+          enterQuiz: "Start",
+          searchPh: "Search by sutra or chapter name…",
+          noResults: "No matching sutra or chapter found.",
+          quizPerRun: "Questions per quiz run",
+          about: "About & credits",
+          listen: "▶ Listen", stop: "■ Stop", speed: "Speed", sleep: "Timer", sleepOff: "Off",
+          prevCh: "← Previous chapter", nextCh: "Next chapter →",
+          prevQ: "← Previous", nextQ: "Next →", finish: "Finish",
+          favEmpty: "No favorite chapters yet. Open a chapter and tap ♡ to add it here.",
+          favTitle: "Favorite chapters",
+          fallbackNote: function (langLabel) { return "No " + langLabel + " version yet — showing the Vietnamese text."; },
+          noVoice: "No voice is available for this language on this device.",
+          translator: "Translator", source: "Source", license: "License",
+          preface: "Translator's Preface",
+          questionOf: function (a, b) { return "Question " + a + "/" + b; },
+          timeLeft: "left",
+          qWhichChapter: "Which chapter is this passage from?",
+          qWhichChapterPham: "Which chapter (vagga) does this verse belong to?",
+          qFillBlank: "Fill in the missing word in this passage:",
+          qWhichSutra: "Which sutra is this passage from?",
+          correct: "Correct!", wrong: "Not quite.", timeout: "Time's up!",
+          correctAnswer: "Correct answer:",
+          explainChapter: function (sutra, ch) { return "This passage is from " + ch + " — " + sutra + "."; },
+          explainSutra: function (sutra, ch) { return "This passage is from " + sutra + " (" + ch + ")."; },
+          explainFill: function (sutra, ch) { return "The full text is in " + ch + " — " + sutra + "."; },
+          viewSource: "View original passage",
+          yourScore: function (a, b) { return "Score: " + a + "/" + b; },
+          bestScore: function (a, b) { return "Best score in this category: " + a + "/" + b; },
+          wrongList: "Questions you missed",
+          noWrong: "Perfect — no mistakes!",
+          yourAnswer: "Your answer:",
+          noAnswer: "(no answer)",
+          playAgain: "Play again", backToCats: "← Categories",
+          loading: "Loading…",
+          loadError: "Could not load the data. Check your connection and try again.",
+          retry: "Retry",
+          quizCats: [
+            { id: "phap-cu", name: "Dhammapada", meta: "Which chapter a verse belongs to, fill in the missing word" },
+            { id: "kinh-ngan", name: "Short Sutras", meta: "Heart Sutra · Diamond · Amitabha · Ullambana" },
+            { id: "dia-tang", name: "Ksitigarbha Sutra", meta: "13 chapters" },
+            { id: "phap-hoa", name: "Lotus Sutra", meta: "28 chapters" },
+            { id: "lang-nghiem", name: "Shurangama Sutra", meta: "10 volumes" },
+            { id: "tong-hop", name: "Mixed Quiz", meta: "All 8 sutras mixed" }
+          ]
+        }
+      };
+      var LANG_LABELS = { vi: "Tiếng Việt", en: "English", pli: "Pāli" };
+
+      /* ================= State (favorites + language persisted in localStorage) ================= */
+      var state = {
+        lang: "vi",
+        tab: "lookup",
+        lookupSutra: null,      // sutra id open in lookup, or null = sutra list
+        favorites: {},          // "sutraId:chIdx" -> true
+        quizCount: 30,
+        best: {}                // category id -> {score,total}
+      };
+      var cache = {};           // sutra id -> parsed JSON
+
+      var STORAGE_KEY = "kinh-phat:v1";
+      function savePrefs() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            lang: state.lang,
+            favorites: state.favorites,
+            quizCount: state.quizCount,
+            best: state.best
+          }));
+        } catch (e) { /* storage unavailable (private mode / quota) — keep session-only */ }
+      }
+      function loadPrefs() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          var p = JSON.parse(raw);
+          if (!p || typeof p !== "object") return;
+          if (p.lang === "vi" || p.lang === "en" || p.lang === "pli") state.lang = p.lang;
+          if (p.favorites && typeof p.favorites === "object") {
+            var fav = {};
+            Object.keys(p.favorites).forEach(function (k) { if (p.favorites[k]) fav[k] = true; });
+            state.favorites = fav;
+          }
+          if (p.quizCount === 10 || p.quizCount === 20 || p.quizCount === 30) state.quizCount = p.quizCount;
+          if (p.best && typeof p.best === "object") state.best = p.best;
+        } catch (e) { /* corrupted value — fall back to defaults */ }
+      }
+      loadPrefs();
+
+      function ui() { return STR[state.lang === "vi" ? "vi" : "en"]; }
+      function esc(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+      function shuffle(a) {
+        for (var i = a.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+      }
+      function sample(arr, n, exclude) {
+        var pool = arr.filter(function (x) { return x !== exclude; });
+        shuffle(pool);
+        return pool.slice(0, n);
+      }
+
+      function loadSutra(id) {
+        if (cache[id]) return Promise.resolve(cache[id]);
+        return fetch("assets/sutras/" + SUTRA_BY_ID[id].file)
+          .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+          .then(function (d) { cache[id] = d; return d; });
+      }
+
+      /* Chapter text in the requested language, with fallback info.
+         Returns { paras:[], langUsed, fellBack } */
+      function chapterText(data, chIdx, lang) {
+        var ch = data.chapters[chIdx];
+        if (!ch) return { paras: [], langUsed: "vi", fellBack: false };
+        if (ch.isPreface) return { paras: ch.text_vi || [], langUsed: "vi", fellBack: lang !== "vi" };
+        var key = lang === "en" ? "text_en" : (lang === "pli" ? "text_pli" : "text_vi");
+        if (lang !== "vi" && ch[key] && ch[key].length) return { paras: ch[key], langUsed: lang, fellBack: false };
+        return { paras: ch.text_vi || [], langUsed: "vi", fellBack: lang !== "vi" };
+      }
+      function chapterTitle(ch, lang) {
+        if (ch.isPreface) return ui().preface;
+        if (lang === "pli" && ch.title_pli) return ch.title_pli;
+        if (lang !== "vi" && ch.title_en) return ch.title_en;
+        return ch.title_vi || ch.title_en || "";
+      }
+      function sutraName(meta, lang) { return lang === "vi" ? meta.vi : meta.en; }
+      /* Chapters list for a sutra, with Kim Cang preface prepended (Vietnamese only in source). */
+      function chaptersOf(id) {
+        var data = cache[id];
+        var list = data.chapters.slice();
+        if (data.preface_vi && data.preface_vi.length) {
+          list.unshift({ isPreface: true, title_vi: ui().preface, text_vi: data.preface_vi });
+        }
+        return list;
+      }
+
+      /* ================= Views ================= */
+      var view = document.getElementById("view");
+
+      function setTab(tab) {
+        state.tab = tab;
+        ["lookup", "quiz", "fav"].forEach(function (t) {
+          document.getElementById("tab-" + t).setAttribute("aria-selected", t === tab ? "true" : "false");
+        });
+        if (tab === "lookup") renderLookup();
+        else if (tab === "fav") renderFavorites();
+        else renderQuizHome();
+      }
+
+      function applyChrome() {
+        var t = ui();
+        document.documentElement.lang = state.lang === "vi" ? "vi" : "en";
+        document.getElementById("appTitle").textContent = t.appTitle;
+        document.getElementById("langName").textContent = t.langName === "English" && state.lang === "pli" ? "Pāli" : (state.lang === "pli" ? "Pāli" : t.langName);
+        document.getElementById("tab-lookup").textContent = t.tabLookup;
+        document.getElementById("tab-quiz").textContent = t.tabQuiz;
+        document.getElementById("tab-fav").textContent = t.tabFav;
+        document.getElementById("speedLabel").textContent = t.speed;
+        document.getElementById("sleepLabel").textContent = t.sleep;
+        document.getElementById("sleepOffOpt").textContent = t.sleepOff;
+        document.getElementById("prevChBtn").textContent = t.prevCh;
+        document.getElementById("nextChBtn").textContent = t.nextCh;
+        updateListenBtn();
+      }
+
+      /* ---------- Lookup ---------- */
+      var lookupQuery = "";
+      function normText(s) {
+        return String(s == null ? "" : s).toLowerCase().normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
+      }
+      function sutraCardHtml(s) {
+        var meta = (state.lang === "vi")
+          ? s.chapters + " " + s.unitVi + (s.extraVi ? " · " + s.extraVi : "") + " · " + s.translatorVi
+          : s.chapters + " " + s.unitEn + (s.extraEn ? " · " + s.extraEn : "") + " · " + s.translatorEn;
+        var langs = s.langs.map(function (l) { return LANG_LABELS[l]; }).join(" · ");
+        return '<button class="sutra-card" type="button" data-sutra="' + s.id + '">' +
+          '<span class="s-name">' + esc(sutraName(s, state.lang)) + '</span>' +
+          '<span class="s-meta">' + esc(meta) + '</span>' +
+          '<span class="s-langs">' + esc(langs) + '</span></button>';
+      }
+      function wireSutraCards(scope) {
+        scope.querySelectorAll("[data-sutra]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            state.lookupSutra = b.getAttribute("data-sutra");
+            renderLookup();
+          });
+        });
+      }
+      function updateLookupResults() {
+        var box = document.getElementById("lkResults");
+        if (!box) return;
+        var t = ui();
+        var q = normText(lookupQuery.trim());
+        if (!q) {
+          var html = '<div class="sutra-list">';
+          SUTRAS.forEach(function (s) { html += sutraCardHtml(s); });
+          html += "</div>";
+          box.innerHTML = html;
+          wireSutraCards(box);
+          return;
+        }
+        var allLoaded = SUTRAS.every(function (s) { return !!cache[s.id]; });
+        if (!allLoaded) {
+          box.innerHTML = '<div class="loading">' + esc(t.loading) + "</div>";
+          Promise.all(SUTRAS.map(function (s) { return loadSutra(s.id).catch(function () { return null; }); })).then(function () {
+            if (state.tab === "lookup" && !state.lookupSutra) updateLookupResults();
+          });
+          return;
+        }
+        var out = "";
+        var sutraHits = SUTRAS.filter(function (s) {
+          return normText(s.vi).indexOf(q) >= 0 || normText(s.en).indexOf(q) >= 0;
+        });
+        if (sutraHits.length) {
+          out += '<div class="sutra-list">';
+          sutraHits.forEach(function (s) { out += sutraCardHtml(s); });
+          out += "</div>";
+        }
+        var chHits = [];
+        SUTRAS.forEach(function (s) {
+          if (!cache[s.id]) return;
+          chaptersOf(s.id).forEach(function (ch, i) {
+            var label = ch.isPreface ? t.preface : (s.chapters > 1 || ch.n ? String(ch.n) + ". " : "") + chapterTitle(ch, state.lang);
+            if (s.id === "vu-lan") label = chapterTitle(ch, state.lang);
+            if (normText(label).indexOf(q) >= 0 || normText(ch.title_vi).indexOf(q) >= 0 || normText(ch.title_en).indexOf(q) >= 0) {
+              chHits.push({ s: s, i: i, label: label });
+            }
+          });
+        });
+        chHits.slice(0, 80).forEach(function (h) {
+          out += '<button class="ch-hit" type="button" data-hit="' + h.s.id + ":" + h.i + '">' +
+            '<span class="h-sutra">' + esc(sutraName(h.s, state.lang)) + '</span>' +
+            '<span class="h-ch">' + esc(h.label) + "</span></button>";
+        });
+        if (!out) out = '<p class="empty-note">' + esc(t.noResults) + "</p>";
+        box.innerHTML = out;
+        wireSutraCards(box);
+        box.querySelectorAll("[data-hit]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var p = b.getAttribute("data-hit").split(":");
+            openReader(p[0], parseInt(p[1], 10));
+          });
+        });
+      }
+      function renderLookup() {
+        var t = ui();
+        if (!state.lookupSutra) {
+          view.innerHTML =
+            '<div class="search-wrap"><input class="search-input" id="lkSearch" type="search" autocomplete="off" placeholder="' +
+            esc(t.searchPh) + '" value="' + esc(lookupQuery) + '"></div><div id="lkResults"></div>';
+          var input = document.getElementById("lkSearch");
+          input.addEventListener("input", function () {
+            lookupQuery = input.value;
+            updateLookupResults();
+          });
+          updateLookupResults();
+          return;
+        }
+        var meta = SUTRA_BY_ID[state.lookupSutra];
+        view.innerHTML = '<div class="view-head"><button class="back-btn" type="button" id="lkBack">←</button>' +
+          '<h2>' + esc(sutraName(meta, state.lang)) + '</h2></div><div class="loading">' + esc(t.loading) + "</div>";
+        document.getElementById("lkBack").addEventListener("click", function () {
+          state.lookupSutra = null; renderLookup();
+        });
+        loadSutra(meta.id).then(function (data) {
+          if (state.tab !== "lookup" || state.lookupSutra !== meta.id) return;
+          var chapters = chaptersOf(meta.id);
+          var html = '<div class="view-head"><button class="back-btn" type="button" id="lkBack">←</button>' +
+            '<h2>' + esc(sutraName(meta, state.lang)) + '</h2></div><div class="chapter-grid">';
+          chapters.forEach(function (ch, i) {
+            var label = ch.isPreface ? t.preface : (meta.chapters > 1 || ch.n ? String(ch.n) + ". " : "") + chapterTitle(ch, state.lang);
+            if (meta.id === "vu-lan") label = chapterTitle(ch, state.lang);
+            var fav = state.favorites[meta.id + ":" + i] ? ' <span class="fav-dot">♥</span>' : "";
+            html += '<button type="button" data-ch="' + i + '">' + esc(label) + fav + "</button>";
+          });
+          html += "</div>";
+          view.innerHTML = html;
+          document.getElementById("lkBack").addEventListener("click", function () {
+            state.lookupSutra = null; renderLookup();
+          });
+          view.querySelectorAll("[data-ch]").forEach(function (b) {
+            b.addEventListener("click", function () { openReader(meta.id, parseInt(b.getAttribute("data-ch"), 10)); });
+          });
+          view.scrollTop = 0;
+        }).catch(function () {
+          view.innerHTML = '<div class="view-head"><button class="back-btn" type="button" id="lkBack">←</button>' +
+            '<h2>' + esc(sutraName(meta, state.lang)) + '</h2></div><p class="err-note">' + esc(t.loadError) +
+            '</p><p style="text-align:center"><button class="link-btn" type="button" id="lkRetry">' + esc(t.retry) + "</button></p>";
+          document.getElementById("lkBack").addEventListener("click", function () { state.lookupSutra = null; renderLookup(); });
+          document.getElementById("lkRetry").addEventListener("click", renderLookup);
+        });
+      }
+
+      /* ---------- Favorites ---------- */
+      function renderFavorites() {
+        var t = ui();
+        var keys = Object.keys(state.favorites).filter(function (k) { return state.favorites[k]; });
+        if (!keys.length) {
+          view.innerHTML = '<p class="empty-note">' + esc(t.favEmpty) + "</p>";
+          return;
+        }
+        var groups = {};
+        keys.forEach(function (k) {
+          var p = k.split(":");
+          (groups[p[0]] = groups[p[0]] || []).push(parseInt(p[1], 10));
+        });
+        var pending = Object.keys(groups).map(function (id) { return loadSutra(id).catch(function () { return null; }); });
+        view.innerHTML = '<div class="loading">' + esc(t.loading) + "</div>";
+        Promise.all(pending).then(function () {
+          if (state.tab !== "fav") return;
+          var html = "";
+          SUTRAS.forEach(function (s) {
+            if (!groups[s.id] || !cache[s.id]) return;
+            var chapters = chaptersOf(s.id);
+            html += '<div class="fav-group"><h3>' + esc(sutraName(s, state.lang)) + '</h3><div class="chapter-grid">';
+            groups[s.id].sort(function (a, b) { return a - b; }).forEach(function (i) {
+              var ch = chapters[i];
+              if (!ch) return;
+              var label = ch.isPreface ? t.preface : (s.chapters > 1 ? String(ch.n) + ". " : "") + chapterTitle(ch, state.lang);
+              if (s.id === "vu-lan") label = chapterTitle(ch, state.lang);
+              html += '<button type="button" data-fav="' + s.id + ":" + i + '">' + esc(label) + ' <span class="fav-dot">♥</span></button>';
+            });
+            html += "</div></div>";
+          });
+          view.innerHTML = html || '<p class="empty-note">' + esc(t.favEmpty) + "</p>";
+          view.querySelectorAll("[data-fav]").forEach(function (b) {
+            b.addEventListener("click", function () {
+              var p = b.getAttribute("data-fav").split(":");
+              openReader(p[0], parseInt(p[1], 10));
+            });
+          });
+          view.scrollTop = 0;
+        });
+      }
+
+      /* ---------- Settings + About ---------- */
+      function renderSettings() {
+        var t = ui();
+        var html = '<div class="view-head"><button class="back-btn" type="button" id="setBack">←</button><h2>' + esc(t.settings) + "</h2></div>";
+        html += '<div class="setting-row"><span class="s-label">' + esc(t.langSheet) + '</span>' +
+          '<select id="langSel">' +
+          ["vi", "en", "pli"].map(function (l) { return '<option value="' + l + '"' + (state.lang === l ? " selected" : "") + ">" + esc(LANG_LABELS[l]) + "</option>"; }).join("") +
+          "</select></div>";
+        html += '<div class="setting-row"><span class="s-label">' + esc(t.quizPerRun) + '</span>' +
+          '<select id="quizCountSel">' +
+          [10, 20, 30].map(function (n) { return '<option value="' + n + '"' + (state.quizCount === n ? " selected" : "") + ">" + n + "</option>"; }).join("") +
+          "</select></div>";
+        html += '<details class="about"><summary>' + esc(t.about) + '</summary><div class="about-body" id="aboutBody">' +
+          '<p class="loading">' + esc(t.loading) + "</p></div></details>";
+        view.innerHTML = html;
+        document.getElementById("setBack").addEventListener("click", function () { settingsOpen = false; setTab(state.tab); });
+        document.getElementById("langSel").addEventListener("change", function (e) {
+          setLang(e.target.value);
+        });
+        document.getElementById("quizCountSel").addEventListener("change", function (e) {
+          state.quizCount = parseInt(e.target.value, 10);
+          savePrefs();
+        });
+        var det = view.querySelector("details.about");
+        det.addEventListener("toggle", function () {
+          if (!det.open || det.dataset.done) return;
+          det.dataset.done = "1";
+          Promise.all(SUTRAS.map(function (s) { return loadSutra(s.id).catch(function () { return null; }); })).then(function () {
+            var body = document.getElementById("aboutBody");
+            if (!body) return;
+            var out = "";
+            SUTRAS.forEach(function (s) {
+              var d = cache[s.id];
+              if (!d) return;
+              out += '<div class="about-item"><h4>' + esc(d.sutra) + (d.en ? " · " + esc(d.en) : "") + "</h4>" +
+                '<p><span class="a-label">' + esc(t.translator) + " (Việt):</span> " + esc(d.translator_vi || "") + "</p>" +
+                (d.translator_en ? '<p><span class="a-label">' + esc(t.translator) + " (English):</span> " + esc(d.translator_en) + "</p>" : "") +
+                '<p><span class="a-label">' + esc(t.source) + ':</span> <a href="' + esc(d.source_vi) + '" target="_blank" rel="noopener">' + esc(d.source_vi) + "</a></p>" +
+                (d.source_en ? '<p><span class="a-label">' + esc(t.source) + ' (EN):</span> <a href="' + esc(d.source_en) + '" target="_blank" rel="noopener">' + esc(d.source_en) + "</a></p>" : "") +
+                '<p><span class="a-label">' + esc(t.license) + ":</span> " + esc(d.license_note || "") + "</p></div>";
+            });
+            body.innerHTML = out;
+          });
+        }, { once: false });
+        view.scrollTop = 0;
+      }
+
+      /* ---------- Language modal ---------- */
+      var langModal = document.getElementById("langModal");
+      function openLangModal() {
+        var t = ui();
+        document.getElementById("langSheetTitle").textContent = t.langSheet;
+        var subs = {
+          vi: state.lang === "vi" ? "" : "",
+          en: "",
+          pli: state.lang === "vi" ? "Chỉ Kinh Pháp Cú có bản Pāli" : "Only the Dhammapada has a Pāli text"
+        };
+        document.getElementById("langOpts").innerHTML = ["vi", "en", "pli"].map(function (l) {
+          return '<button class="lang-opt" type="button" role="radio" aria-checked="' + (state.lang === l) + '" data-lang="' + l + '">' +
+            esc(LANG_LABELS[l]) + (subs[l] ? '<span class="l-sub">' + esc(subs[l]) + "</span>" : "") + "</button>";
+        }).join("");
+        langModal.querySelectorAll("[data-lang]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            setLang(b.getAttribute("data-lang"));
+            langModal.classList.remove("open");
+          });
+        });
+        langModal.classList.add("open");
+      }
+      langModal.addEventListener("click", function (e) { if (e.target === langModal) langModal.classList.remove("open"); });
+
+      function setLang(l) {
+        state.lang = l;
+        savePrefs();
+        applyChrome();
+        if (quiz) quiz.langDirty = true;
+        if (reader.open) renderReaderChapter();
+        else if (settingsOpen) renderSettings();
+        else if (state.tab === "quiz" && quiz) startQuiz(quiz.cat);
+        else setTab(state.tab);
+      }
+
+      /* ================= Reader + Listen (TTS karaoke) ================= */
+      var settingsOpen = false;
+      var reader = { open: false, sutraId: null, chIdx: 0 };
+      var readerEl = document.getElementById("reader");
+      var readerBody = document.getElementById("readerBody");
+      var listenBtn = document.getElementById("listenBtn");
+      var tts = {
+        playing: false, paraIdx: -1, paras: [], spokenParas: [], voiceLang: "vi-VN",
+        utterance: null, fallbackTimer: null, wordIdx: -1
+      };
+
+      function updateListenBtn() {
+        listenBtn.textContent = tts.playing ? ui().stop : ui().listen;
+      }
+
+      function openReader(sutraId, chIdx) {
+        stopListen();
+        reader.open = true;
+        reader.sutraId = sutraId;
+        reader.chIdx = chIdx;
+        readerEl.classList.add("open");
+        document.getElementById("app").style.visibility = "hidden";
+        loadSutra(sutraId).then(function () { renderReaderChapter(); })
+          .catch(function () {
+            readerBody.innerHTML = '<p class="err-note">' + esc(ui().loadError) + "</p>";
+          });
+      }
+      function closeReader() {
+        stopListen();
+        stopSleepTimer();
+        reader.open = false;
+        readerEl.classList.remove("open");
+        document.getElementById("app").style.visibility = "";
+        if (state.tab === "fav") renderFavorites();
+        else if (state.tab === "lookup") renderLookup();
+        else if (state.tab === "quiz") {
+          if (quiz && quiz.langDirty) startQuiz(quiz.cat);
+          else if (quiz) renderQuestion();
+          else renderQuizHome();
+        }
+      }
+
+      function renderReaderChapter() {
+        if (!reader.open || !cache[reader.sutraId]) return;
+        var meta = SUTRA_BY_ID[reader.sutraId];
+        var data = cache[reader.sutraId];
+        var chapters = chaptersOf(reader.sutraId);
+        var ch = chapters[reader.chIdx];
+        if (!ch) return;
+        var res;
+        if (ch.isPreface) res = { paras: ch.text_vi || [], langUsed: "vi", fellBack: state.lang !== "vi" };
+        else {
+          var raw = data.chapters[chapters.indexOf(ch)];
+          var key = state.lang === "en" ? "text_en" : (state.lang === "pli" ? "text_pli" : "text_vi");
+          if (state.lang !== "vi" && raw[key] && raw[key].length) res = { paras: raw[key], langUsed: state.lang, fellBack: false };
+          else res = { paras: raw.text_vi || [], langUsed: "vi", fellBack: state.lang !== "vi" };
+        }
+        document.getElementById("readerTitle").textContent = chapterTitle(ch, state.lang);
+        var favBtn = document.getElementById("readerFav");
+        var isFav = !!state.favorites[reader.sutraId + ":" + reader.chIdx];
+        favBtn.textContent = isFav ? "♥" : "♡";
+        favBtn.classList.toggle("faved", isFav);
+
+        var isDhp = reader.sutraId === "phap-cu" && !ch.isPreface;
+        var verseStart = 1;
+        if (isDhp) {
+          var rawIdx = data.chapters.indexOf(ch);
+          var upto = 0;
+          for (var i = 0; i < rawIdx; i++) upto += data.chapters[i].text_vi.length;
+          verseStart = upto + 1;
+        }
+        var html = "";
+        if (ch.note && state.lang === "vi") html += '<p class="ch-note">' + esc(ch.note) + "</p>";
+        if (res.fellBack) html += '<p class="lang-fallback">' + esc(ui().fallbackNote(LANG_LABELS[state.lang])) + "</p>";
+        html += '<div class="scripture" id="scripture">';
+        res.paras.forEach(function (p, i) {
+          var num = isDhp ? '<span class="vnum">' + (verseStart + i) + "</span>" : "";
+          html += '<p data-para="' + i + '"' + (isDhp ? ' class="verse"' : "") + ">" + num + esc(p) + "</p>";
+        });
+        html += "</div>";
+        readerBody.innerHTML = html;
+        readerBody.scrollTop = 0;
+        document.getElementById("prevChBtn").disabled = reader.chIdx <= 0;
+        document.getElementById("nextChBtn").disabled = reader.chIdx >= chapters.length - 1;
+        // Prepare spoken text: Pāli selection reads the parallel Vietnamese (per frame spec).
+        var spokenLang = state.lang;
+        var spoken;
+        if (state.lang === "pli") {
+          spoken = { paras: ch.isPreface ? (ch.text_vi || []) : data.chapters[data.chapters.indexOf(ch)].text_vi || [], langUsed: "vi" };
+        } else if (res.langUsed === state.lang) spoken = res;
+        else spoken = { paras: ch.isPreface ? (ch.text_vi || []) : (data.chapters[data.chapters.indexOf(ch)].text_vi || []), langUsed: "vi" };
+        tts.paras = res.paras;
+        tts.spokenParas = spoken.paras;
+        tts.voiceLang = spoken.langUsed === "en" ? "en-US" : "vi-VN";
+        tts.paraIdx = -1;
+      }
+
+      /* ----- Karaoke word wrapping ----- */
+      function wrapWords(pEl) {
+        if (pEl.dataset.wrapped) return;
+        var numHtml = "";
+        var vnum = pEl.querySelector(".vnum");
+        if (vnum) { numHtml = vnum.outerHTML; vnum.remove(); }
+        var text = pEl.textContent;
+        var words = text.split(/(\s+)/);
+        pEl.innerHTML = numHtml + words.map(function (w) {
+          if (!w) return "";
+          if (/^\s+$/.test(w)) return w;
+          return '<span class="w">' + esc(w) + "</span>";
+        }).join("");
+        pEl.dataset.wrapped = "1";
+      }
+      function highlightWord(pEl, idx) {
+        var spans = pEl.querySelectorAll(".w");
+        spans.forEach(function (s, i) { s.classList.toggle("on", i === idx); });
+        var cur = spans[idx];
+        if (cur) {
+          var r = cur.getBoundingClientRect();
+          var br = readerBody.getBoundingClientRect();
+          if (r.top < br.top + 40 || r.bottom > br.bottom - 40) {
+            readerBody.scrollTop += r.top - br.top - br.height * 0.35;
+          }
+        }
+      }
+      function clearHighlights() {
+        readerBody.querySelectorAll(".w.on").forEach(function (s) { s.classList.remove("on"); });
+      }
+
+      /* ----- TTS engine: reads paragraph by paragraph, karaoke per word ----- */
+      function speakPara(i) {
+        if (!tts.playing) return;
+        if (i >= tts.spokenParas.length) { stopListen(); return; }
+        tts.paraIdx = i;
+        var displayIdx = Math.min(i, tts.paras.length - 1);
+        var pEl = readerBody.querySelector('[data-para="' + displayIdx + '"]');
+        var spokenText = tts.spokenParas[i];
+        // If display language differs from spoken (Pāli -> Việt), highlight by proportion.
+        var displayText = tts.paras[displayIdx] || spokenText;
+        if (pEl) { wrapWords(pEl); highlightWord(pEl, -1); pEl.scrollIntoView({ block: "center", behavior: "smooth" }); }
+
+        if (!("speechSynthesis" in window)) { stopListen(); return; }
+        var u = new SpeechSynthesisUtterance(spokenText.replace(/\n/g, " "));
+        u.lang = tts.voiceLang;
+        u.rate = parseFloat(document.getElementById("speedSel").value) || 1;
+        var voices = speechSynthesis.getVoices();
+        var v = voices.filter(function (x) { return x.lang && x.lang.toLowerCase().indexOf(tts.voiceLang.toLowerCase().slice(0, 2)) === 0; })[0];
+        if (v) u.voice = v;
+        tts.utterance = u;
+        var spokenWords = spokenText.split(/\s+/).filter(Boolean);
+        var displayWords = displayText.split(/\s+/).filter(Boolean);
+        var boundarySeen = false;
+        u.onboundary = function (e) {
+          if (!tts.playing || typeof e.charIndex !== "number") return;
+          boundarySeen = true;
+          var upto = spokenText.slice(0, e.charIndex).split(/\s+/).filter(Boolean).length;
+          var di = displayWords.length === spokenWords.length ? upto : Math.round(upto * displayWords.length / Math.max(1, spokenWords.length));
+          if (pEl) highlightWord(pEl, di);
+        };
+        // Fallback: browsers without boundary events advance by estimated timing.
+        var estMs = Math.max(900, spokenText.length / (13 * u.rate) * 1000);
+        var started = Date.now();
+        clearInterval(tts.fallbackTimer);
+        tts.fallbackTimer = setInterval(function () {
+          if (!tts.playing || boundarySeen) return;
+          var frac = (Date.now() - started) / estMs;
+          if (frac >= 1) { clearInterval(tts.fallbackTimer); return; }
+          if (pEl) highlightWord(pEl, Math.min(displayWords.length - 1, Math.floor(frac * displayWords.length)));
+        }, 200);
+        u.onend = function () {
+          clearInterval(tts.fallbackTimer);
+          if (tts.playing) speakPara(i + 1);
+        };
+        u.onerror = function () {
+          clearInterval(tts.fallbackTimer);
+          if (tts.playing) speakPara(i + 1);
+        };
+        speechSynthesis.speak(u);
+      }
+      function startListen() {
+        if (!("speechSynthesis" in window)) {
+          listenBtn.textContent = ui().noVoice;
+          setTimeout(updateListenBtn, 2200);
+          return;
+        }
+        speechSynthesis.cancel();
+        tts.playing = true;
+        updateListenBtn();
+        speakPara(0);
+      }
+      function stopListen() {
+        tts.playing = false;
+        tts.paraIdx = -1;
+        clearInterval(tts.fallbackTimer);
+        if ("speechSynthesis" in window) speechSynthesis.cancel();
+        clearHighlights();
+        updateListenBtn();
+      }
+      listenBtn.addEventListener("click", function () {
+        if (tts.playing) stopListen(); else startListen();
+      });
+      document.getElementById("speedSel").addEventListener("change", function () {
+        if (tts.playing) { var at = Math.max(0, tts.paraIdx); speechSynthesis.cancel(); clearInterval(tts.fallbackTimer); speakPara(at); }
+      });
+
+      /* ----- Sleep timer: face becomes a live countdown once set ----- */
+      var sleep = { endAt: 0, timer: null, tick: null };
+      var sleepSel = document.getElementById("sleepSel");
+      var sleepFace = document.getElementById("sleepFace");
+      function fmtClock(ms) {
+        var s = Math.max(0, Math.ceil(ms / 1000));
+        return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2);
+      }
+      function stopSleepTimer() {
+        sleep.endAt = 0;
+        clearTimeout(sleep.timer); clearInterval(sleep.tick);
+        sleepFace.style.display = "none";
+        sleepSel.style.display = "";
+        sleepSel.value = "0";
+      }
+      sleepSel.addEventListener("change", function () {
+        var mins = parseInt(sleepSel.value, 10);
+        clearTimeout(sleep.timer); clearInterval(sleep.tick);
+        if (!mins) { stopSleepTimer(); return; }
+        sleep.endAt = Date.now() + mins * 60000;
+        sleepSel.style.display = "none";
+        sleepFace.style.display = "";
+        var draw = function () { sleepFace.textContent = "⏱ " + fmtClock(sleep.endAt - Date.now()); };
+        draw();
+        sleep.tick = setInterval(draw, 500);
+        sleep.timer = setTimeout(function () { stopListen(); stopSleepTimer(); }, mins * 60000);
+      });
+      sleepFace.addEventListener("click", function () {
+        // Tapping the countdown re-opens the picker.
+        clearTimeout(sleep.timer); clearInterval(sleep.tick);
+        sleep.endAt = 0;
+        sleepFace.style.display = "none";
+        sleepSel.style.display = "";
+        sleepSel.focus();
+        sleepSel.click();
+      });
+
+      /* ----- Reader chrome ----- */
+      document.getElementById("readerBack").addEventListener("click", closeReader);
+      document.getElementById("readerFav").addEventListener("click", function () {
+        var key = reader.sutraId + ":" + reader.chIdx;
+        if (state.favorites[key]) delete state.favorites[key]; else state.favorites[key] = true;
+        savePrefs();
+        renderReaderChapter();
+      });
+      document.getElementById("readerGlobe").addEventListener("click", openLangModal);
+      document.getElementById("prevChBtn").addEventListener("click", function () {
+        if (reader.chIdx > 0) { stopListen(); reader.chIdx--; renderReaderChapter(); }
+      });
+      document.getElementById("nextChBtn").addEventListener("click", function () {
+        var chapters = chaptersOf(reader.sutraId);
+        if (reader.chIdx < chapters.length - 1) { stopListen(); reader.chIdx++; renderReaderChapter(); }
+      });
+
+      /* ================= Quiz (questions generated from the real texts) ================= */
+      var QUIZ_SETS = {
+        "phap-cu": ["phap-cu"],
+        "kinh-ngan": ["tam-kinh", "kim-cang", "a-di-da", "vu-lan"],
+        "dia-tang": ["dia-tang"],
+        "phap-hoa": ["phap-hoa"],
+        "lang-nghiem": ["lang-nghiem"],
+        "tong-hop": SUTRAS.map(function (s) { return s.id; })
+      };
+      var quiz = null;
+
+      function parasForQuiz(data, rawCh, lang) {
+        var key = lang === "en" ? "text_en" : (lang === "pli" ? "text_pli" : "text_vi");
+        if (lang !== "vi" && rawCh[key] && rawCh[key].length) return rawCh[key];
+        return rawCh.text_vi || [];
+      }
+      function chLabel(sutraId, rawCh) {
+        var meta = SUTRA_BY_ID[sutraId];
+        var title = chapterTitle(rawCh, state.lang);
+        return meta.chapters > 1 ? String(rawCh.n) + ". " + title : title;
+      }
+      function readerIdxOf(sutraId, rawCh) {
+        var data = cache[sutraId];
+        var off = data.preface_vi && data.preface_vi.length ? 1 : 0;
+        return data.chapters.indexOf(rawCh) + off;
+      }
+      function pickPara(data, rawCh, lang, minLen, maxLen) {
+        var paras = parasForQuiz(data, rawCh, lang);
+        var cands = [];
+        paras.forEach(function (p, i) {
+          var clean = p.replace(/\s+/g, " ").trim();
+          if (clean.length >= minLen && clean.length <= maxLen) cands.push(i);
+        });
+        if (!cands.length) return null;
+        var i = cands[Math.floor(Math.random() * cands.length)];
+        return { idx: i, text: paras[i] };
+      }
+
+      function buildQuestions(catId, count) {
+        var ids = QUIZ_SETS[catId];
+        var multi = ids.length > 1;
+        var questions = [];
+        var used = {};
+        var poolCache = {};
+        var attempts = 0;
+        var typeCycle = multi ? ["chapter", "fill", "sutra"] : ["chapter", "fill"];
+        while (questions.length < count && attempts < count * 60) {
+          attempts++;
+          var type = typeCycle[questions.length % typeCycle.length];
+          var sid = ids[Math.floor(Math.random() * ids.length)];
+          var data = cache[sid];
+          if (!data) continue;
+          var rawChs = data.chapters;
+          var rawCh = rawChs[Math.floor(Math.random() * rawChs.length)];
+          if (type === "chapter" && rawChs.length < 4) type = "fill";
+          var isVerse = sid === "phap-cu";
+          var picked = pickPara(data, rawCh, state.lang, isVerse ? 20 : 40, isVerse ? 400 : 420);
+          if (!picked) continue;
+          var key = sid + ":" + rawCh.n + ":" + picked.idx + ":" + type;
+          if (used[key]) continue;
+          var cleanText = picked.text.replace(/\s*\n\s*/g, "\n").trim();
+          var q = null;
+          if (type === "chapter") {
+            var others = sample(rawChs, 3, rawCh);
+            if (others.length < 3) continue;
+            var opts = shuffle([rawCh].concat(others));
+            q = {
+              kind: "chapter",
+              prompt: sid === "phap-cu" ? ui().qWhichChapterPham : ui().qWhichChapter,
+              quote: cleanText,
+              options: opts.map(function (c) { return chLabel(sid, c); }),
+              answer: opts.indexOf(rawCh),
+              sutraId: sid, rawCh: rawCh
+            };
+          } else if (type === "sutra") {
+            var otherS = sample(SUTRAS, 3, SUTRA_BY_ID[sid]);
+            var optsS = shuffle([SUTRA_BY_ID[sid]].concat(otherS));
+            q = {
+              kind: "sutra",
+              prompt: ui().qWhichSutra,
+              quote: cleanText,
+              options: optsS.map(function (s) { return sutraName(s, state.lang); }),
+              answer: optsS.indexOf(SUTRA_BY_ID[sid]),
+              sutraId: sid, rawCh: rawCh
+            };
+          } else {
+            // fill in the blank
+            var flat = cleanText.replace(/\n/g, " ");
+            var words = flat.split(/\s+/);
+            var candIdx = [];
+            words.forEach(function (w, i) {
+              var bare = w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+              if (bare.length >= 4 && i > 0 && i < words.length - 1) candIdx.push(i);
+            });
+            if (!candIdx.length) continue;
+            var wi = candIdx[Math.floor(Math.random() * candIdx.length)];
+            var answerWord = words[wi];
+            var bareAns = answerWord.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+            // distractors: words of similar length from the same sutra (pool built once, bucketed by length)
+            var buckets = poolCache[sid];
+            if (!buckets) {
+              var seenW = {};
+              buckets = {};
+              rawChs.forEach(function (c) {
+                parasForQuiz(data, c, state.lang).forEach(function (p) {
+                  p.replace(/\n/g, " ").split(/\s+/).forEach(function (w) {
+                    if (seenW[w]) return;
+                    seenW[w] = true;
+                    var b = w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+                    if (b.length >= 3) (buckets[b.length] = buckets[b.length] || []).push(w);
+                  });
+                });
+              });
+              poolCache[sid] = buckets;
+            }
+            var near = [];
+            for (var L = Math.max(3, bareAns.length - 3); L <= bareAns.length + 3; L++) {
+              if (buckets[L]) near = near.concat(buckets[L]);
+            }
+            near = near.filter(function (w) {
+              return w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "").toLowerCase() !== bareAns.toLowerCase();
+            });
+            var distr = [];
+            var guard = 0;
+            while (distr.length < 3 && near.length && guard++ < 60) {
+              var cand = near[Math.floor(Math.random() * near.length)];
+              if (distr.indexOf(cand) === -1) distr.push(cand);
+            }
+            if (distr.length < 3) continue;
+            var optsF = shuffle([answerWord].concat(distr));
+            var shown = words.slice();
+            shown[wi] = "___";
+            q = {
+              kind: "fill",
+              prompt: ui().qFillBlank,
+              quote: shown.join(" "),
+              fullText: cleanText,
+              blankWord: answerWord,
+              options: optsF,
+              answer: optsF.indexOf(answerWord),
+              sutraId: sid, rawCh: rawCh
+            };
+          }
+          if (!q) continue;
+          used[key] = true;
+          q.explain = q.kind === "sutra"
+            ? ui().explainSutra(sutraName(SUTRA_BY_ID[sid], state.lang), chLabel(sid, rawCh))
+            : (q.kind === "fill"
+              ? ui().explainFill(sutraName(SUTRA_BY_ID[sid], state.lang), chLabel(sid, rawCh))
+              : ui().explainChapter(sutraName(SUTRA_BY_ID[sid], state.lang), chLabel(sid, rawCh)));
+          q.readerIdx = readerIdxOf(sid, rawCh);
+          questions.push(q);
+        }
+        return questions;
+      }
+
+      function renderQuizHome() {
+        var t = ui();
+        var html = '<div class="quiz-cat-list">';
+        t.quizCats.forEach(function (c) {
+          var best = state.best[c.id];
+          var meta = c.meta + (best ? " · ★ " + best.score + "/" + best.total : "");
+          html += '<div class="quiz-cat">' +
+            '<button class="q-main" type="button" data-cat="' + c.id + '">' +
+            '<span class="q-name">' + esc(c.name) + '</span><span class="q-meta">' + esc(meta) + "</span></button>" +
+            '<button class="q-enter" type="button" data-cat="' + c.id + '">' + esc(t.enterQuiz) + "</button></div>";
+        });
+        html += "</div>";
+        view.innerHTML = html;
+        view.querySelectorAll("[data-cat]").forEach(function (b) {
+          b.addEventListener("click", function () { startQuiz(b.getAttribute("data-cat")); });
+        });
+        view.scrollTop = 0;
+      }
+
+      function startQuiz(catId) {
+        var t = ui();
+        view.innerHTML = '<div class="loading">' + esc(t.loading) + "</div>";
+        Promise.all(QUIZ_SETS[catId].map(function (id) { return loadSutra(id); })).then(function () {
+          var qs = buildQuestions(catId, state.quizCount);
+          quiz = {
+            cat: catId, questions: qs, idx: 0,
+            answers: qs.map(function () { return null; }),
+            remain: qs.map(function () { return 30; }),
+            timerId: null
+          };
+          renderQuestion();
+        }).catch(function () {
+          view.innerHTML = '<p class="err-note">' + esc(t.loadError) + '</p><p style="text-align:center"><button class="link-btn" type="button" id="qRetry">' + esc(t.retry) + "</button></p>";
+          document.getElementById("qRetry").addEventListener("click", function () { startQuiz(catId); });
+        });
+      }
+
+      function stopQuizTimer() { if (quiz && quiz.timerId) { clearInterval(quiz.timerId); quiz.timerId = null; } }
+
+      function renderQuestion() {
+        var t = ui();
+        stopQuizTimer();
+        var q = quiz.questions[quiz.idx];
+        var ans = quiz.answers[quiz.idx];
+        var locked = ans !== null;
+        var quoteHtml = esc(q.quote).replace(/___/g, '<span class="blank">' + (locked && q.kind === "fill" ? esc(q.blankWord) : "&nbsp;") + "</span>").replace(/\n/g, "<br>");
+        var html = '<div class="view-head"><button class="back-btn" type="button" id="qBack">←</button><h2>' +
+          esc(t.quizCats.filter(function (c) { return c.id === quiz.cat; })[0].name) + "</h2></div>";
+        html += '<div class="quiz-top"><span>' + esc(t.questionOf(quiz.idx + 1, quiz.questions.length)) + '</span>' +
+          '<span class="timer" id="qTimer">' + (locked ? "—" : "⏱ " + quiz.remain[quiz.idx] + "s") + "</span></div>" +
+          '<div class="timer-track"><div class="timer-fill" id="qFill" style="width:' + (locked ? 0 : (quiz.remain[quiz.idx] / 30 * 100)) + '%"></div></div>';
+        html += '<p class="quiz-q">' + esc(q.prompt) + '</p><div class="quiz-quote">' + quoteHtml + '</div><div class="quiz-opts">';
+        q.options.forEach(function (opt, i) {
+          var cls = "quiz-opt";
+          if (locked) {
+            if (i === q.answer) cls += " correct";
+            else if (ans && ans.picked === i) cls += " wrong";
+          }
+          html += '<button class="' + cls + '" type="button" data-opt="' + i + '"' + (locked ? " disabled" : "") + ">" +
+            '<span class="opt-letter">' + "ABCD"[i] + "</span>" + esc(opt) + "</button>";
+        });
+        html += "</div>";
+        if (locked) {
+          var ok = ans && ans.picked === q.answer;
+          html += '<div class="quiz-explain"><p class="verdict ' + (ok ? "ok" : "bad") + '">' +
+            esc(ans && ans.timedOut ? t.timeout : (ok ? t.correct : t.wrong)) + "</p>" +
+            "<p>" + esc(t.correctAnswer) + " <strong>" + esc(q.options[q.answer]) + "</strong></p>" +
+            "<p>" + esc(q.explain) + "</p>" +
+            (q.kind === "fill" ? '<p style="font-family:\'Noto Serif\',serif">“' + esc(q.fullText).replace(/\n/g, "<br>") + "”</p>" : "") +
+            '<button class="link-btn" type="button" id="qSource">' + esc(t.viewSource) + "</button></div>";
+        }
+        html += '<div class="quiz-nav">' +
+          '<button type="button" id="qPrev"' + (quiz.idx === 0 ? " disabled" : "") + ">" + esc(t.prevQ) + "</button>" +
+          (quiz.idx < quiz.questions.length - 1
+            ? '<button type="button" class="primary" id="qNext">' + esc(t.nextQ) + "</button>"
+            : '<button type="button" class="primary" id="qFinish">' + esc(t.finish) + "</button>") +
+          "</div>";
+        view.innerHTML = html;
+        view.scrollTop = 0;
+        document.getElementById("qBack").addEventListener("click", function () { stopQuizTimer(); quiz = null; renderQuizHome(); });
+        view.querySelectorAll("[data-opt]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            if (quiz.answers[quiz.idx] !== null) return;
+            var picked = parseInt(b.getAttribute("data-opt"), 10);
+            quiz.answers[quiz.idx] = { picked: picked, timedOut: false };
+            renderQuestion();
+          });
+        });
+        var src = document.getElementById("qSource");
+        if (src) src.addEventListener("click", function () { stopQuizTimer(); openReader(q.sutraId, q.readerIdx); });
+        var prev = document.getElementById("qPrev");
+        if (prev) prev.addEventListener("click", function () { quiz.idx--; renderQuestion(); });
+        var next = document.getElementById("qNext");
+        if (next) next.addEventListener("click", function () { quiz.idx++; renderQuestion(); });
+        var fin = document.getElementById("qFinish");
+        if (fin) fin.addEventListener("click", renderResults);
+        if (!locked) {
+          var timerEl = document.getElementById("qTimer");
+          var fillEl = document.getElementById("qFill");
+          quiz.timerId = setInterval(function () {
+            quiz.remain[quiz.idx] -= 0.25;
+            var r = Math.max(0, Math.ceil(quiz.remain[quiz.idx]));
+            if (timerEl) { timerEl.textContent = "⏱ " + r + "s"; timerEl.classList.toggle("low", r <= 5); }
+            if (fillEl) { fillEl.style.width = (quiz.remain[quiz.idx] / 30 * 100) + "%"; fillEl.classList.toggle("low", r <= 5); }
+            if (quiz.remain[quiz.idx] <= 0) {
+              quiz.answers[quiz.idx] = { picked: -1, timedOut: true };
+              renderQuestion();
+            }
+          }, 250);
+        }
+      }
+
+      function renderResults() {
+        var t = ui();
+        stopQuizTimer();
+        var score = 0;
+        quiz.questions.forEach(function (q, i) {
+          if (quiz.answers[i] && quiz.answers[i].picked === q.answer) score++;
+        });
+        var total = quiz.questions.length;
+        var prevBest = state.best[quiz.cat];
+        if (!prevBest || score > prevBest.score) { state.best[quiz.cat] = { score: score, total: total }; savePrefs(); }
+        var html = '<p class="result-score">' + esc(t.yourScore(score, total)) + "</p>" +
+          '<p class="result-sub">' + esc(t.bestScore(state.best[quiz.cat].score, state.best[quiz.cat].total)) + "</p>";
+        var wrongIdx = [];
+        quiz.questions.forEach(function (q, i) { if (!quiz.answers[i] || quiz.answers[i].picked !== q.answer) wrongIdx.push(i); });
+        if (!wrongIdx.length) {
+          html += '<p class="empty-note">' + esc(t.noWrong) + "</p>";
+        } else {
+          html += "<h3>" + esc(t.wrongList) + " (" + wrongIdx.length + ")</h3>";
+          wrongIdx.forEach(function (i) {
+            var q = quiz.questions[i];
+            var a = quiz.answers[i];
+            html += '<div class="wrong-item"><p class="w-q">' + esc(q.prompt) + '</p>' +
+              '<p style="font-family:\'Noto Serif\',serif">“' + esc(q.quote.length > 220 ? q.quote.slice(0, 220) + "…" : q.quote).replace(/\n/g, "<br>") + "”</p>" +
+              '<p class="yours">' + esc(t.yourAnswer) + " " + esc(a && a.picked >= 0 ? q.options[a.picked] : t.noAnswer) + "</p>" +
+              '<p class="right">' + esc(t.correctAnswer) + " " + esc(q.options[q.answer]) + "</p>" +
+              "<p>" + esc(q.explain) + "</p>" +
+              '<button class="link-btn" type="button" data-src="' + i + '">' + esc(t.viewSource) + "</button></div>";
+          });
+        }
+        html += '<div class="quiz-nav"><button type="button" id="rCats">' + esc(t.backToCats) + '</button>' +
+          '<button type="button" class="primary" id="rAgain">' + esc(t.playAgain) + "</button></div>";
+        view.innerHTML = html;
+        view.scrollTop = 0;
+        document.getElementById("rCats").addEventListener("click", function () { quiz = null; renderQuizHome(); });
+        document.getElementById("rAgain").addEventListener("click", function () { startQuiz(quiz.cat); });
+        view.querySelectorAll("[data-src]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var q = quiz.questions[parseInt(b.getAttribute("data-src"), 10)];
+            openReader(q.sutraId, q.readerIdx);
+          });
+        });
+      }
+
+      /* ================= Wiring ================= */
+      document.getElementById("tab-lookup").addEventListener("click", function () { settingsOpen = false; setTab("lookup"); });
+      document.getElementById("tab-quiz").addEventListener("click", function () { settingsOpen = false; stopQuizTimer(); setTab("quiz"); });
+      document.getElementById("tab-fav").addEventListener("click", function () { settingsOpen = false; setTab("fav"); });
+      document.getElementById("globeBtn").addEventListener("click", function () { settingsOpen = true; renderSettings(); });
+      if ("speechSynthesis" in window) {
+        speechSynthesis.getVoices();
+        speechSynthesis.onvoiceschanged = function () { speechSynthesis.getVoices(); };
+      }
+      applyChrome();
+      setTab("lookup");
+    </script>
+  </body>
+</html>
