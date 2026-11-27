@@ -1,0 +1,7 @@
+# Secrets — never commit
+keystore/storepass.txt
+keystore/keypass.txt
+keystore/*.keystore
+# Build outputs
+android/
+node_modules/
